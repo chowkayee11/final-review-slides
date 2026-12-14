@@ -59,7 +59,7 @@ Do not process the full course before discovering that the requested deliverable
 
 ### 1. Inventory and classify
 
-Create a source inventory before summarizing. For every file record its path, type, apparent role, lecture identifier, title, page/slide count, language, and ordering evidence.
+Follow [checkpointing.md](references/checkpointing.md) for independent counts, batching and resumption. Create a source inventory before summarizing. For every file record its path, type, apparent role, lecture identifier, title, page/slide count, language, and ordering evidence.
 
 Classify files as lecture, review, syllabus, assignment, quiz/exam, answer key, or unknown. Search case-insensitively for `revision`, `review`, `final review`, `recap`, `summary`, `复习`, `总复习`, `考试重点`, and equivalent content signals. Confirm candidates from their contents rather than filenames alone.
 
@@ -167,3 +167,4 @@ Apply gates to the agreed scope. Record exclusions with reasons before work. A u
 - PASS requires every applicable gate and artifact to pass.
 - PARTIAL requires explicit acceptance of each unresolved limitation (including uncertain rows, missing visual review or source-only fallback). Preserve failed checks in the report.
 - FAIL for any other blocking failure. Never convert a failed check into PASS.
+
