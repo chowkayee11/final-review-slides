@@ -4,9 +4,29 @@
 
 `final-review-slides` is an agent skill for Codex and DeepSeek Harness that turns PDF and PowerPoint lecture materials into source-cited final-exam review packs and mock exams. It supports English, Chinese, and mixed-language courses while preserving lecture order, technical terminology, formulas, and traceable page or slide references.
 
-## v2 local workflow
+## v2 quick start
 
-Choose `mode: learn | review | cram | open-book | practice | mock` independently of depth. Review is the default. See [mode outputs](references/review-modes.md) and [resumption](references/checkpointing.md). The agent maintains progress.json. The inventory script detects source changes. Python 3.9+ and pdfinfo support automatic counts. Old ledgers need a manifest and explicit visual statuses.
+After installation, attach PDF or PPTX decks and use this prompt in Codex. In DeepSeek Harness, replace the invocation with `/final-review-slides`.
+
+```text
+$final-review-slides Prepare a bilingual exam review from these lectures.
+mode: cram
+exam_in: 2 days
+language: bilingual
+depth: comprehensive
+flashcards: true
+```
+
+| Mode | Best for | Default materials |
+|---|---|---|
+| `review` (default) | Systematic revision | Full notes, quick reference, mistakes guide, course map and an exam when supported |
+| `learn` | First pass | Standard pack with prerequisites, worked examples and independent tasks |
+| `cram` | Last-minute study | Prioritized plan, quick reference, mistakes and deferred topics |
+| `open-book` | Fast lookup | Reference sheet indexed by terms, formulas and pages |
+| `practice` | Targeted drills | Chapter and mixed exercises with separate solutions |
+| `mock` | Exam simulation | Paper, separate solutions and blueprint |
+
+Mode selects artifacts. Depth controls explanation detail. Optional `flashcards: true` exports UTF-8 `flashcards.tsv`. Every mode retains verification records. Selective outputs distinguish internal coverage from published content. See [study modes and recall](references/review-modes.md).
 
 ## Features
 
@@ -190,11 +210,25 @@ Completion requires, as applicable:
 - formulas and visually dependent content are verified against rendered source pages;
 - sampled citations resolve to directly supporting pages;
 - derived reference sheets remain traceable to source evidence;
-- all required LaTeX documents compile successfully;
+- all requested PDFs build with the selected backend and retain TeX sources;
 - every generated PDF passes visual inspection;
 - mock-exam questions and solutions pass assessment-specific validation.
 
 The skill reports verified coverage numerically and discloses exclusions or unresolved uncertainty instead of claiming unsupported perfection.
+
+## Resuming work and migrating older ledgers
+
+The agent maintains `progress.json` using the [checkpoint workflow](references/checkpointing.md). The script detects changes with SHA-256. Pass the full input set with unique filenames every time. For legacy CSVs, generate an independent manifest and populate `visual_check` with `checked` plus findings in `notes`, or `not_required` for confirmed nonvisual pages.
+
+Run these maintenance commands from the repository root with Python 3.9+ and, for automatic PDF counts, `pdfinfo`. The first command flags every page for inspection. Triage pages and complete the CSV before running the second command.
+
+```sh
+python scripts/build_manifest.py source-manifest.json L01.pdf L02.pptx
+python scripts/validate_coverage.py coverage.csv --manifest source-manifest.json
+python -m unittest discover -s tests
+```
+
+The script checks structure only. Overall `PASS` requires every applicable gate. Use `PARTIAL` only for explicitly accepted limitations and `FAIL` for other blockers.
 
 ## Repository structure
 
@@ -216,6 +250,7 @@ final-review-slides/
 │   ├── output-schemas.md
 │   ├── quality-gates.md
 │   └── source-and-priority.md
+├── tests/
 └── scripts/
     ├── build_manifest.py
     └── validate_coverage.py

@@ -4,13 +4,29 @@
 
 `final-review-slides` 是一个适用于 Codex 和 DeepSeek Harness 的期末复习 Skill，可将 PDF 和 PowerPoint 课程讲义整理为带来源引用的完整复习资料，并根据 Revision、Quiz、作业及往年题生成模拟试卷。它支持中文、英文和中英混合课程，同时保留原始授课顺序、专业术语、公式以及可追溯的页码或幻灯片引用。
 
-## v2 使用方式
+## v2 快速开始
 
-新增六种模式，可与 depth 独立设置。learn 用于初学，review 为默认复习包，cram 用于冲刺，open-book 提供开卷索引，practice 用于练习，mock 只生成模拟卷、答案和命题说明，均保留核验记录。可附加 exam_in 和 flashcards。详见[模式说明](references/review-modes.md)和[续作规则](references/checkpointing.md)。
+安装后，附上 PDF 或 PPTX 课件，在 Codex 中输入以下提示。DeepSeek Harness 用户将开头替换为 `/final-review-slides`。
 
-例如输入「用 $final-review-slides 处理这些课件，mode: cram，exam_in: 2 days，language: bilingual」。
+```text
+$final-review-slides 请按课件顺序整理期末复习资料。
+mode: cram
+exam_in: 2 days
+language: bilingual
+depth: comprehensive
+flashcards: true
+```
 
-清单脚本通过哈希识别变化，章节进度由 Agent 维护。自动统计需要 Python 3.9+，PDF 还需 pdfinfo。旧版 CSV 需补充独立清单和视觉检查状态。
+| 模式 | 适用场景 | 默认内容 |
+|---|---|---|
+| `review`（默认） | 系统复习 | 完整讲义、速查表、易错点、课程图，证据充分时附模拟卷 |
+| `learn` | 首次学习 | 完整复习包，增加前置知识、分步例题和独立练习 |
+| `cram` | 考前冲刺 | 按优先级安排复习，提供速查表、易错点和暂缓主题 |
+| `open-book` | 开卷考试 | 可按术语、公式和页码检索的速查表 |
+| `practice` | 专项训练 | 章节练习、跨章节综合题和独立解析 |
+| `mock` | 模拟考试 | 试卷、独立答案和命题说明 |
+
+模式决定交付内容，`depth` 控制讲解深度。可选的 `flashcards: true` 会导出 UTF-8 格式的 `flashcards.tsv`。所有模式保留核验记录，精选资料会区分内部核验范围与实际收录范围。详见[模式与自测设计](references/review-modes.md)。
 
 ## 主要功能
 
@@ -204,11 +220,25 @@ Mermaid 源文件始终保留。Skill 不会尝试绕过安全沙箱。
 - 公式和依赖视觉信息的内容已经与渲染后的原页面核对；
 - 抽查的引用能够指向直接支持相应结论的页面；
 - 速查表和易错点内容均可追溯到课程资料；
-- 所有必需的 LaTeX 文件成功编译；
+- 所有要求的 PDF 均成功生成并保留 TeX 源文件；
 - 所有生成的 PDF 通过视觉检查；
 - 模拟题和答案通过专门的考试质量验证。
 
 Skill 会用数字报告已验证的覆盖情况，并披露排除内容和未解决的不确定性，而不是在没有证据时声称“绝无遗漏”。
+
+## 续作与旧版迁移
+
+Agent 按[续作规则](references/checkpointing.md)维护 `progress.json`。脚本通过 SHA-256 检测文件变化。每次都传入全套文件，文件名必须唯一。旧版 CSV 需补建独立清单，并逐页填写 `visual_check`。已核验页用 `checked` 并在 `notes` 写明发现，确认无需视觉核验的页面用 `not_required`。
+
+以下命令供维护者在仓库根目录分步运行。需要 Python 3.9+，自动统计 PDF 页数还需 `pdfinfo`。第一步默认所有页面都要视觉核验。完成分流和填写 CSV 后再运行第二步。
+
+```sh
+python scripts/build_manifest.py source-manifest.json L01.pdf L02.pptx
+python scripts/validate_coverage.py coverage.csv --manifest source-manifest.json
+python -m unittest discover -s tests
+```
+
+脚本通过仅表示结构检查通过。全部适用检查通过才可标为 `PASS`。用户明确接受全部未解决限制时标为 `PARTIAL`，其他阻塞情况标为 `FAIL`。
 
 ## 仓库结构
 
@@ -230,6 +260,7 @@ final-review-slides/
 │   ├── output-schemas.md
 │   ├── quality-gates.md
 │   └── source-and-priority.md
+├── tests/
 └── scripts/
     ├── build_manifest.py
     └── validate_coverage.py
