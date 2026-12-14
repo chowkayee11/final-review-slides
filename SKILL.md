@@ -1,6 +1,6 @@
 ---
 name: final-review-slides
-description: Create Chinese-, English-, or bilingual final-exam review packs and source-grounded mock exams from PDF/PPTX lecture decks in Codex, DeepSeek Harness, or another tool-capable agent harness. Use for 期末复习, 课件总结, 考点整理, 模拟题, final review notes, formula/concept sheets, misconception guides, or source-cited exam preparation materials. Preserve lecture and slide order, inspect visual evidence, retain LaTeX sources, and apply strict coverage, depth, assessment, and rendering gates.
+description: Create Chinese-, English-, or bilingual final-exam review packs and source-grounded mock exams from PDF/PPTX lecture decks in Codex, DeepSeek Harness, or another tool-capable agent harness. Use for 考前冲刺, 开卷索引, 章节自测, 期末复习, 课件总结, 考点整理, 模拟题, final review notes, formula/concept sheets, misconception guides, or source-cited exam preparation materials. Preserve lecture and slide order, inspect visual evidence, retain LaTeX sources, and apply strict coverage, depth, assessment, and rendering gates.
 ---
 
 # Final Review Slides
@@ -17,7 +17,9 @@ Capability loss never weakens evidence standards silently. If the active harness
 
 ## Required deliverables
 
-Unless the user explicitly changes the outputs, create:
+Read [review-modes.md](references/review-modes.md) first. Accept mode: learn | review (default) | cram | open-book | practice | mock, optional exam_in and flashcards. Explicit requests override mode defaults. Scope all subsequent artifact, map, build and assessment instructions to the agreed list.
+
+The standard pack includes:
 
 - `final-review.tex` and `final-review.pdf`: complete lecture-by-lecture review in source order.
 - `quick-reference.tex` and `quick-reference.pdf`: formulas, symbols, conditions, concepts, and fast lookup tables.
@@ -53,7 +55,7 @@ Read [bilingual-writing.md](references/bilingual-writing.md) when deciding termi
 
 ### 0. Preflight harness capabilities and build environment
 
-Before deep extraction or drafting, verify that the active harness can read the inputs, run the coverage validator, render source/output pages, and inspect rendered images. Then copy and compile `assets/build-smoke-test.tex`. It tests Chinese, English, mathematics, tables, and hyperlinks. Select a working PDF backend using [build-and-render.md](references/build-and-render.md), record the result, and test Mermaid or its PDF-native fallback at the same time.
+Before deep extraction or drafting, verify that the active harness can read the inputs, run the coverage validator, render source/output pages, and inspect rendered images. For PDF outputs, copy and compile `assets/build-smoke-test.tex`. It tests Chinese, English, mathematics, tables, and hyperlinks. Select a working PDF backend using [build-and-render.md](references/build-and-render.md), record the result, and test the map fallback if applicable.
 
 Do not process the full course before discovering that the requested deliverables cannot be built. If no PDF backend works, stop early and ask whether the user accepts a source-only delivery; do not silently downgrade.
 
@@ -81,7 +83,7 @@ Never present an inferred exam point as instructor-confirmed. If sources conflic
 
 Read all decks broadly before writing chapter summaries. Identify major themes, subtopics, prerequisites, formula-heavy regions, examples, and assessment links.
 
-Create one canonical `course-map.json`, then derive `course-map.mmd` as a Mermaid mind map showing course → major themes → subtopics → lecture identifiers. The map may show conceptual dependencies, but the written review must retain original lecture order.
+When a map is in scope, create one canonical `course-map.json`, then derive `course-map.mmd` as a Mermaid mind map showing course → major themes → subtopics → lecture identifiers. The map may show conceptual dependencies, but the written review must retain original lecture order.
 
 Use a privacy-safe rendering ladder: (1) use a trusted local Mermaid renderer when its browser runtime is permitted; (2) otherwise derive a PDF-native LaTeX hierarchy/tree from the same JSON and embed it, while preserving `.mmd`; (3) use a remote renderer only with explicit user consent because it transmits course structure. Never bypass the sandbox. Mermaid image rendering is conditional; an embedded map consistent with the canonical JSON is mandatory.
 
@@ -99,7 +101,7 @@ Run `python scripts/validate_coverage.py coverage.csv --manifest source-manifest
 
 ### 5. Summarize in strict source order
 
-Write `final-review` by lecture order, then by page/slide order within each lecture. Do not reorganize the main chapters for thematic elegance. Handle cross-links with “see Lecture X” references rather than moving content.
+Apply the subject guidance, competency table, active recall and transfer checks in review-modes.md. Write `final-review` by lecture order, then by page/slide order within each lecture. Do not reorganize the main chapters for thematic elegance. Handle cross-links with “see Lecture X” references rather than moving content.
 
 For each chapter include, where supported:
 

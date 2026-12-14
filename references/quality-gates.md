@@ -1,6 +1,6 @@
 # Quality gates
 
-All blocking gates must pass.
+All applicable blocking gates must pass. Mark out-of-scope artifact checks N/A with a reason. For selective modes verify internal coverage separately and map Revision points to verified notes. Check all self-test IDs, corresponding answers, evidence and lookup links where included.
 
 | Gate | Blocking test |
 |---|---|
