@@ -31,7 +31,7 @@ When Revision/Review, assignments, quizzes, midterms, past exams, or an explicit
 - `mock-exam-solutions.tex` and `mock-exam-solutions.pdf`: model solutions, marking points, common errors, difficulty, assessed concepts, and citations.
 - `mock-exam-blueprint.md`: scope, evidence basis, topic/type/difficulty/mark allocation, and validation results.
 
-Keep generated files and intermediates in one dedicated output directory. Preserve `.tex` sources. Do not claim completion unless all required files exist, all PDFs compile successfully, and rendered PDFs pass visual inspection.
+Keep generated files and intermediates in one dedicated output directory. Preserve `.tex` sources. Do not claim completion unless all required files exist, all requested PDFs build successfully via the selected backend, and rendered PDFs pass visual inspection.
 
 ## Intake contract
 
@@ -93,7 +93,9 @@ Create one ledger row for every source page or PPTX slide. At minimum record:
 
 Allowed dispositions are `covered`, `duplicate`, `administrative`, `blank`, and `uncertain`. Every row must have a disposition. `duplicate`, `administrative`, and `blank` require a short reason; `uncertain` blocks completion until resolved or explicitly accepted by the user.
 
-Use `scripts/validate_coverage.py` to validate the machine-readable CSV ledger before finalization.
+Independently count sources before drafting. Example source-manifest.json: {"sources":{"L1":{"pages":3,"visual_required":[2]}}}. Use 1-based physical indices. Flag visual pages during triage and update flags when new evidence appears.
+Use visual_check=checked with findings in notes, or not_required for nonvisual pages. Covered rows use A/B/C and concise/comprehensive/deep. Duplicate rows reuse a covered concept_id and cite the original in notes.
+Run `python scripts/validate_coverage.py coverage.csv --manifest source-manifest.json`. Archive both inputs with the report. Structural PASS does not establish citation accuracy or teaching quality.
 
 ### 5. Summarize in strict source order
 
@@ -156,13 +158,12 @@ Do not claim “no omissions” as an unsupported absolute. Report verified cove
 - all explicit review topics represented
 - all required visual pages checked
 - all citations sampled and validated
-- the three core `.tex` files and three successfully compiled, visually checked PDFs
+- all in-scope sources and successfully built, visually checked PDFs
 - mock-exam artifacts when assessment evidence or the user request triggers them
 - canonical map JSON, Mermaid source, and a successfully embedded Mermaid or PDF-native fallback map
 - a complete `coverage-report.md` with PASS/FAIL results
 
-Report one overall delivery state:
-
-- `PASS`: all requested PDFs exist and pass visual QA.
-- `PARTIAL`: sources are complete but PDFs are absent, only when the user explicitly accepted source-only delivery after preflight.
-- `FAIL`: required PDFs or blocking verification remain unavailable.
+Apply gates to the agreed scope. Record exclusions with reasons before work. A user-approved scope change replaces defaults.
+- PASS requires every applicable gate and artifact to pass.
+- PARTIAL requires explicit acceptance of each unresolved limitation (including uncertain rows, missing visual review or source-only fallback). Preserve failed checks in the report.
+- FAIL for any other blocking failure. Never convert a failed check into PASS.
