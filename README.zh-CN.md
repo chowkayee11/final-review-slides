@@ -4,6 +4,14 @@
 
 `final-review-slides` 是一个适用于 Codex 和 DeepSeek Harness 的期末复习 Skill，可将 PDF 和 PowerPoint 课程讲义整理为带来源引用的完整复习资料，并根据 Revision、Quiz、作业及往年题生成模拟试卷。它支持中文、英文和中英混合课程，同时保留原始授课顺序、专业术语、公式以及可追溯的页码或幻灯片引用。
 
+## v2 使用方式
+
+新增六种模式，可与 depth 独立设置。learn 用于初学，review 为默认复习包，cram 用于冲刺，open-book 提供开卷索引，practice 用于练习，mock 只生成模拟卷、答案和命题说明，均保留核验记录。可附加 exam_in 和 flashcards。详见[模式说明](references/review-modes.md)和[续作规则](references/checkpointing.md)。
+
+例如输入「用 $final-review-slides 处理这些课件，mode: cram，exam_in: 2 days，language: bilingual」。
+
+清单脚本通过哈希识别变化，章节进度由 Agent 维护。自动统计需要 Python 3.9+，PDF 还需 pdfinfo。旧版 CSV 需补充独立清单和视觉检查状态。
+
 ## 主要功能
 
 - 支持一个或多个 `.pdf`、`.pptx` 讲义。
@@ -213,6 +221,9 @@ final-review-slides/
 │   ├── build-smoke-test.tex
 │   └── review-template.tex
 ├── references/
+│   ├── checkpointing.md
+│   ├── document-design.md
+│   ├── review-modes.md
 │   ├── bilingual-writing.md
 │   ├── build-and-render.md
 │   ├── mock-exam.md
@@ -220,6 +231,7 @@ final-review-slides/
 │   ├── quality-gates.md
 │   └── source-and-priority.md
 └── scripts/
+    ├── build_manifest.py
     └── validate_coverage.py
 ```
 

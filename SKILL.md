@@ -49,7 +49,7 @@ Accept `language: auto | zh | en | bilingual`. Do not block when the user omits 
 
 Accept `depth: concise | comprehensive | deep`; default to `comprehensive`. `final-review` is a teaching document, not a compressed outline. The depth option does not authorize omissions.
 
-Read [bilingual-writing.md](references/bilingual-writing.md) when deciding terminology. Read [source-and-priority.md](references/source-and-priority.md) before assigning exam importance. Read [output-schemas.md](references/output-schemas.md) before drafting. Read [build-and-render.md](references/build-and-render.md) before creating full drafts. Read [quality-gates.md](references/quality-gates.md) before verification.
+Read [bilingual-writing.md](references/bilingual-writing.md) when deciding terminology. Read [source-and-priority.md](references/source-and-priority.md) before assigning exam importance. Read [output-schemas.md](references/output-schemas.md) before drafting. Read [build-and-render.md](references/build-and-render.md) before creating full drafts. Use [document-design.md](references/document-design.md) for PDF layout and navigation. Read [quality-gates.md](references/quality-gates.md) before verification.
 
 ## Workflow
 

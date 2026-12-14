@@ -4,6 +4,10 @@
 
 `final-review-slides` is an agent skill for Codex and DeepSeek Harness that turns PDF and PowerPoint lecture materials into source-cited final-exam review packs and mock exams. It supports English, Chinese, and mixed-language courses while preserving lecture order, technical terminology, formulas, and traceable page or slide references.
 
+## v2 local workflow
+
+Choose `mode: learn | review | cram | open-book | practice | mock` independently of depth. Review is the default. See [mode outputs](references/review-modes.md) and [resumption](references/checkpointing.md). The agent maintains progress.json. The inventory script detects source changes. Python 3.9+ and pdfinfo support automatic counts. Old ledgers need a manifest and explicit visual statuses.
+
 ## Features
 
 - Accepts one or more `.pdf` and `.pptx` lecture decks.
@@ -203,6 +207,9 @@ final-review-slides/
 │   ├── build-smoke-test.tex
 │   └── review-template.tex
 ├── references/
+│   ├── checkpointing.md
+│   ├── document-design.md
+│   ├── review-modes.md
 │   ├── bilingual-writing.md
 │   ├── build-and-render.md
 │   ├── mock-exam.md
@@ -210,6 +217,7 @@ final-review-slides/
 │   ├── quality-gates.md
 │   └── source-and-priority.md
 └── scripts/
+    ├── build_manifest.py
     └── validate_coverage.py
 ```
 

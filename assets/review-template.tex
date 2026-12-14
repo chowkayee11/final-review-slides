@@ -10,6 +10,17 @@
 \hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.45em}
+\hypersetup{bookmarksopen=true,bookmarksnumbered=true,linkcolor=black}
+\pagestyle{myheadings}
+\newcommand{\lecture}[1]{\section{#1}\markboth{#1}{#1}}
+\newcommand{\studylabel}[1]{\par\medskip\noindent\textbf{#1}\enspace\nopagebreak}
+\newcommand{\lookup}[2]{\hyperref[#1]{#2}\enspace(p.~\pageref{#1})}
 \begin{document}
+% Remove contents for short sheets and question papers.
+\tableofcontents
+\clearpage
+% \lecture{Lecture 01}\label{lec:01}
+% \studylabel{Definition} ...
+% \lookup{lec:01}{Lecture 01}
 % Replace with artifact-specific title and verified, source-cited content.
 \end{document}
