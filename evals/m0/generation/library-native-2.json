@@ -1,0 +1,17 @@
+{
+  "case": "library",
+  "arm": "native",
+  "trial": 2,
+  "model": "gpt-6.3-astra",
+  "seconds": 14.422,
+  "usage": {
+    "input_tokens": 19721,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 126,
+    "reasoning_output_tokens": 0
+  },
+  "prompt_sha256": "f104adfc9ba12f14b7b7af7aac3442bc2959d2a028715a0d92b5a9f3593b625d",
+  "pdf_sha256": "abfdcf47b41f62565520ca4c9a5d9c237bd616650737911999e8bee41c96cdb3",
+  "note": "# Library Loans — Study Notes\n\n## Key Facts\n\n- **Page 1:** A recorded 12 loans, while B recorded 18 loans. (p. 1)\n- **Page 2:** Loans are counted at checkout, excluding renewals. (p. 2)\n\n## Application Question\n\nIf B has 18 checkouts and 5 renewals, how many loans should be recorded?\n\n## Answer and Evidence\n\n**Answer:** 18 loans.\n\n**Evidence:** B recorded 18 loans (p. 1). Renewals are excluded from the loan count (p. 2)."
+}

@@ -1,0 +1,17 @@
+{
+  "case": "networks",
+  "arm": "v2",
+  "trial": 1,
+  "model": "gpt-6.3-astra",
+  "seconds": 16.407,
+  "usage": {
+    "input_tokens": 28920,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 186,
+    "reasoning_output_tokens": 0
+  },
+  "prompt_sha256": "c14b41e7859a56157ce889f3d7c19e8f87646fa1713eb977e2b86c67c5b225a7",
+  "pdf_sha256": "ecc662113862837a98a06a1c3e7edc08af5165d6692cafbf5d374af638542c9a",
+  "note": "# Networks — Study Note\n\n## Page 1 — Flow Control vs. Congestion Control\n\n- **Flow control** protects the receiver. [p. 1]\n- **Congestion control** protects the network. [p. 1]\n\n**Key distinction:** The two mechanisms differ in what they protect. [p. 1]\n\n## Page 2 — Receiver Window\n\n- A receiver advertises its **available window**. [p. 2]\n\n## Application Question\n\nA receiver advertises a smaller available window. Which control mechanism is relevant to protecting the receiver, and why?\n\n## Answer and Evidence\n\n**Flow control** is relevant because its purpose is to protect the receiver.\n\n- **Evidence:** Flow control protects the receiver, whereas congestion control protects the network. [p. 1]\n- **Supporting fact:** The receiver advertises its available window. [p. 2]"
+}

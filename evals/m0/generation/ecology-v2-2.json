@@ -1,0 +1,17 @@
+{
+  "case": "ecology",
+  "arm": "v2",
+  "trial": 2,
+  "model": "gpt-6.3-astra",
+  "seconds": 16.94,
+  "usage": {
+    "input_tokens": 28918,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 180,
+    "reasoning_output_tokens": 0
+  },
+  "prompt_sha256": "c14b41e7859a56157ce889f3d7c19e8f87646fa1713eb977e2b86c67c5b225a7",
+  "pdf_sha256": "f512ea0cfc07ea1a2224ad055400fff3ef56d1780a19e01b8359402e7d801170",
+  "note": "# Ecology — Seedling Census\n\n## Study Notes\n\n- **Seedling counts:** The horizontal bar chart shows 24 seedlings in A and 16 in B. A has 8 more seedlings than B. [p. 1]\n- **Counting rule:** The census counts only living seedlings. Dead seedlings are excluded. [p. 2]\n\n## Application Question\n\nIf 3 seedlings in A die and the number of living seedlings in B remains unchanged, how many living seedlings would the next census record in total?\n\n## Answer and Evidence\n\n**37 living seedlings.**\n\n- A: \\(24-3=21\\)\n- B: \\(16\\)\n- Total: \\(21+16=37\\)\n\n**Evidence:** The original counts are 24 and 16 [p. 1]. Only living seedlings qualify for the census [p. 2]."
+}

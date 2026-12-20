@@ -1,0 +1,17 @@
+{
+  "case": "library",
+  "arm": "native",
+  "trial": 1,
+  "model": "gpt-6.3-astra",
+  "seconds": 16.115,
+  "usage": {
+    "input_tokens": 19719,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 134,
+    "reasoning_output_tokens": 0
+  },
+  "prompt_sha256": "f104adfc9ba12f14b7b7af7aac3442bc2959d2a028715a0d92b5a9f3593b625d",
+  "pdf_sha256": "abfdcf47b41f62565520ca4c9a5d9c237bd616650737911999e8bee41c96cdb3",
+  "note": "# Library — Study Notes\n\n## Key Facts\n\n- **Page 1:** Category A recorded 12 loans, while category B recorded 18 loans. (p. 1)\n- **Page 2:** Loans are counted at checkout. Renewals are excluded. (p. 2)\n\n## Application Question\n\nIf category A records 12 checkouts and 5 renewals, how many loans should be reported?\n\n## Answer and Evidence\n\n**Answer:** 12 loans.\n\n**Evidence:** Category A has 12 loans (p. 1). Only checkouts count toward loans, and renewals are excluded (p. 2)."
+}

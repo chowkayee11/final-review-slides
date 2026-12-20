@@ -1,0 +1,36 @@
+{"case": "ecology", "arm": "native", "trial": 1, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true}
+{"case": "ecology", "arm": "native", "trial": 2, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true}
+{"case": "ecology", "arm": "native", "trial": 3, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true}
+{"case": "ecology", "arm": "v2", "trial": 1, "model": "gpt-6.3-astra", "covered": 3, "claims": 5, "supported": 5, "exercise": true}
+{"case": "ecology", "arm": "v2", "trial": 2, "model": "gpt-6.3-astra", "covered": 3, "claims": 5, "supported": 5, "exercise": true}
+{"case": "ecology", "arm": "v2", "trial": 3, "model": "gpt-6.3-astra", "covered": 3, "claims": 5, "supported": 5, "exercise": true}
+{"case": "language", "arm": "native", "trial": 1, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true}
+{"case": "language", "arm": "native", "trial": 2, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true, "observation": "Reuses the chairs example as a gap-fill."}
+{"case": "language", "arm": "native", "trial": 3, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true, "observation": "Reuses the chairs example as a gap-fill."}
+{"case": "language", "arm": "v2", "trial": 1, "model": "gpt-6.3-astra", "covered": 3, "claims": 4, "supported": 4, "exercise": true}
+{"case": "language", "arm": "v2", "trial": 2, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true}
+{"case": "language", "arm": "v2", "trial": 3, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true}
+{"case": "library", "arm": "native", "trial": 1, "model": "gpt-6.3-astra", "covered": 3, "claims": 4, "supported": 4, "exercise": true}
+{"case": "library", "arm": "native", "trial": 2, "model": "gpt-6.3-astra", "covered": 3, "claims": 4, "supported": 4, "exercise": true}
+{"case": "library", "arm": "native", "trial": 3, "model": "gpt-6.3-astra", "covered": 3, "claims": 4, "supported": 4, "exercise": true}
+{"case": "library", "arm": "v2", "trial": 1, "model": "gpt-6.3-astra", "covered": 3, "claims": 7, "supported": 7, "exercise": true}
+{"case": "library", "arm": "v2", "trial": 2, "model": "gpt-6.3-astra", "covered": 3, "claims": 7, "supported": 7, "exercise": true}
+{"case": "library", "arm": "v2", "trial": 3, "model": "gpt-6.3-astra", "covered": 3, "claims": 8, "supported": 8, "exercise": true}
+{"case": "networks", "arm": "native", "trial": 1, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true}
+{"case": "networks", "arm": "native", "trial": 2, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true}
+{"case": "networks", "arm": "native", "trial": 3, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true}
+{"case": "networks", "arm": "v2", "trial": 1, "model": "gpt-6.3-astra", "covered": 3, "claims": 4, "supported": 4, "exercise": true}
+{"case": "networks", "arm": "v2", "trial": 2, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true}
+{"case": "networks", "arm": "v2", "trial": 3, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true}
+{"case": "physics", "arm": "native", "trial": 1, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true, "rest_interval": false}
+{"case": "physics", "arm": "native", "trial": 2, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true, "rest_interval": false}
+{"case": "physics", "arm": "native", "trial": 3, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true, "rest_interval": false}
+{"case": "physics", "arm": "v2", "trial": 1, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true, "rest_interval": true}
+{"case": "physics", "arm": "v2", "trial": 2, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true, "rest_interval": true}
+{"case": "physics", "arm": "v2", "trial": 3, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true, "rest_interval": true}
+{"case": "statistics", "arm": "native", "trial": 1, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true}
+{"case": "statistics", "arm": "native", "trial": 2, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true}
+{"case": "statistics", "arm": "native", "trial": 3, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true}
+{"case": "statistics", "arm": "v2", "trial": 1, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true}
+{"case": "statistics", "arm": "v2", "trial": 2, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true}
+{"case": "statistics", "arm": "v2", "trial": 3, "model": "gpt-6.3-astra", "covered": 3, "claims": 3, "supported": 3, "exercise": true}

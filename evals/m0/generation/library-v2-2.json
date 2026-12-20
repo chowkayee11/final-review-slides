@@ -1,0 +1,17 @@
+{
+  "case": "library",
+  "arm": "v2",
+  "trial": 2,
+  "model": "gpt-6.3-astra",
+  "seconds": 16.291,
+  "usage": {
+    "input_tokens": 28920,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 241,
+    "reasoning_output_tokens": 0
+  },
+  "prompt_sha256": "c14b41e7859a56157ce889f3d7c19e8f87646fa1713eb977e2b86c67c5b225a7",
+  "pdf_sha256": "abfdcf47b41f62565520ca4c9a5d9c237bd616650737911999e8bee41c96cdb3",
+  "note": "# Library Loans — Study Note\n\n## Page 1 — Loan Comparison\n\n- Category A recorded **12 loans**. [p. 1]\n- Category B recorded **18 loans**. [p. 1]\n- The horizontal bars represent loan counts. B’s longer bar indicates 6 more loans than A, or 50% more. [p. 1]\n\n## Page 2 — Counting Rule\n\n- Loans are counted at checkout. [p. 2]\n- Renewals are excluded from the loan count. [p. 2]\n\n## Application Question\n\n**Q1.** If category A records 4 additional checkouts and 3 renewals, while category B remains unchanged, what is A’s updated loan count, and how does it compare with B?\n\n## Answer and Evidence\n\n**A1.** Category A has **16 loans**, which is **2 fewer than B**.\n\n- Updated A count: \\(12+4=16\\). [p. 1]\n- The 3 renewals are excluded. [p. 2]\n- Difference: \\(18-16=2\\). [p. 1]"
+}

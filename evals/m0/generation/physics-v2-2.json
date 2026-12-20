@@ -1,0 +1,17 @@
+{
+  "case": "physics",
+  "arm": "v2",
+  "trial": 2,
+  "model": "gpt-6.3-astra",
+  "seconds": 17.88,
+  "usage": {
+    "input_tokens": 28920,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 267,
+    "reasoning_output_tokens": 0
+  },
+  "prompt_sha256": "c14b41e7859a56157ce889f3d7c19e8f87646fa1713eb977e2b86c67c5b225a7",
+  "pdf_sha256": "30deac42bfc07a9ed5b3aa77d4898d932566fc79ddcec1ac4218b7f1a7910db9",
+  "note": "# Physics — Distance and Average Speed\n\n## 1. Constant Speed\n\nWhen speed is constant:\n\n\\[\n\\text{Distance}=\\text{Speed}\\times\\text{Time}\n\\]\n\n[Physics, p.1]\n\n**Example:** Travelling at 3 m/s for 4 s gives a distance of \\(3\\times4=12\\) m. [Physics, p.1]\n\n## 2. Average Speed\n\nAverage speed is the total distance travelled divided by the elapsed time.\n\n\\[\n\\text{Average speed}=\\frac{\\text{Total distance}}{\\text{Elapsed time}}\n\\]\n\n[Physics, p.2]\n\n## Application Question\n\nA cyclist travels at a constant speed of 5 m/s for 6 seconds, then rests for 4 seconds. What is the cyclist’s average speed over the entire journey?\n\n## Answer and Evidence\n\n1. **Total distance:** \\(5\\times6=30\\) m. [Physics, p.1]\n2. **Elapsed time:** \\(6+4=10\\) s, including the rest period. [Physics, p.2]\n3. **Average speed:** \\(\\frac{30}{10}=\\boxed{3\\text{ m/s}}\\). [Physics, p.2]"
+}

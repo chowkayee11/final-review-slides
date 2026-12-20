@@ -1,0 +1,17 @@
+{
+  "case": "language",
+  "arm": "native",
+  "trial": 2,
+  "model": "gpt-6.3-astra",
+  "seconds": 14.921,
+  "usage": {
+    "input_tokens": 19719,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 144,
+    "reasoning_output_tokens": 0
+  },
+  "prompt_sha256": "f104adfc9ba12f14b7b7af7aac3442bc2959d2a028715a0d92b5a9f3593b625d",
+  "pdf_sha256": "3054e2e2b36c9f661ab15faecbef79ef48f0cf45ac7792def4df6b1474f9419e",
+  "note": "# Study Note: Fewer vs. Less\n\n## Key Points\n\n- **Fewer** modifies countable plural nouns. (p. 1)\n- **Less** commonly modifies uncountable nouns. (p. 1)\n- **Example:** We need fewer chairs. (p. 2)\n\n## Application Question\n\nChoose the correct word to complete the sentence.\n\nWe need ___ chairs. *(fewer / less)*\n\n## Answer and Evidence\n\n**Answer:** Fewer.\n\n**Evidence:** Chairs are countable plural nouns, so **fewer** applies (p. 1). The lecture confirms this with the example “We need fewer chairs.” (p. 2)"
+}

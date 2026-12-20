@@ -1,0 +1,17 @@
+{
+  "case": "networks",
+  "arm": "native",
+  "trial": 2,
+  "model": "gpt-6.3-astra",
+  "seconds": 15.242,
+  "usage": {
+    "input_tokens": 19719,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 146,
+    "reasoning_output_tokens": 0
+  },
+  "prompt_sha256": "f104adfc9ba12f14b7b7af7aac3442bc2959d2a028715a0d92b5a9f3593b625d",
+  "pdf_sha256": "ecc662113862837a98a06a1c3e7edc08af5165d6692cafbf5d374af638542c9a",
+  "note": "# Networks — Study Note\n\n## Key Concepts\n\n### Page 1 — Control Mechanisms\n- **Flow control** protects the receiver (p. 1).\n- **Congestion control** protects the network (p. 1).\n\n### Page 2 — Receiver Window\n- A receiver advertises its available window (p. 2).\n\n## Application Question\n\nA receiver advertises its available window. Which control mechanism is this associated with, and what does it protect?\n\n## Answer and Evidence\n\n**Answer:** Flow control, which protects the receiver.\n\n**Evidence:**\n- Flow control protects the receiver (p. 1).\n- The receiver advertises its available window (p. 2)."
+}

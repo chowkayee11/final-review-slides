@@ -1,0 +1,17 @@
+{
+  "case": "statistics",
+  "arm": "v2",
+  "trial": 2,
+  "model": "gpt-6.3-astra",
+  "seconds": 21.087,
+  "usage": {
+    "input_tokens": 28918,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 235,
+    "reasoning_output_tokens": 0
+  },
+  "prompt_sha256": "c14b41e7859a56157ce889f3d7c19e8f87646fa1713eb977e2b86c67c5b225a7",
+  "pdf_sha256": "db90bc1ccc8c2269fa3229a664c385f74d02299fdef6de762a67cd6d7ae515c0",
+  "note": "# Statistics — The Mean\n\n## Page 1: Definition and Calculation\n\n- **Mean** \\(=\\dfrac{\\text{sum}}{n}\\), where \\(n\\) is the number of observations and \\(n>0\\). [p. 1]\n- **Example:** \\(\\operatorname{Mean}(2,4,6)=\\dfrac{2+4+6}{3}=4\\). [p. 1]\n\n## Page 2: Adding the Current Mean\n\nAdding a new observation equal to the current mean leaves the mean unchanged. [p. 2]\n\n## Application Question\n\nA dataset contains \\(2,4,6\\). A fourth observation of \\(4\\) is added. What is the new mean? Explain why.\n\n## Answer and Evidence\n\n**The new mean is 4.**\n\n\\[\n\\frac{2+4+6+4}{4}=\\frac{16}{4}=4.\n\\]\n\nThe original mean is \\(4\\) [p. 1]. Since the added observation equals the current mean, the mean remains unchanged [p. 2]."
+}

@@ -1,0 +1,17 @@
+{
+  "case": "ecology",
+  "arm": "native",
+  "trial": 3,
+  "model": "gpt-6.3-astra",
+  "seconds": 17.151,
+  "usage": {
+    "input_tokens": 19721,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 162,
+    "reasoning_output_tokens": 0
+  },
+  "prompt_sha256": "f104adfc9ba12f14b7b7af7aac3442bc2959d2a028715a0d92b5a9f3593b625d",
+  "pdf_sha256": "f512ea0cfc07ea1a2224ad055400fff3ef56d1780a19e01b8359402e7d801170",
+  "note": "# Ecology — Study Notes\n\n## Key Facts\n\n### Page 1 — Seedling Counts\n- A has 24 seedlings. (p. 1)\n- B has 16 seedlings. (p. 1)\n\n### Page 2 — Census Rule\n- The census counts only living seedlings. (p. 2)\n\n## Application Question\n\nIf 4 seedlings in A die and all seedlings in B remain alive, how many living seedlings will the next census record in total?\n\n## Answer and Evidence\n\n**Answer:** 36 living seedlings.\n\n**Calculation:** (24 − 4) + 16 = 36.\n\n**Evidence:** A initially has 24 seedlings and B has 16 (p. 1). The census excludes dead seedlings (p. 2)."
+}

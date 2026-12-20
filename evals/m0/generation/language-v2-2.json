@@ -1,0 +1,17 @@
+{
+  "case": "language",
+  "arm": "v2",
+  "trial": 2,
+  "model": "gpt-6.3-astra",
+  "seconds": 16.2,
+  "usage": {
+    "input_tokens": 28920,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 152,
+    "reasoning_output_tokens": 0
+  },
+  "prompt_sha256": "c14b41e7859a56157ce889f3d7c19e8f87646fa1713eb977e2b86c67c5b225a7",
+  "pdf_sha256": "3054e2e2b36c9f661ab15faecbef79ef48f0cf45ac7792def4df6b1474f9419e",
+  "note": "# Fewer vs. Less\n\n## Usage Rules\n\n- **Fewer** modifies countable plural nouns. [p. 1]\n- **Less** commonly modifies uncountable nouns. [p. 1]\n\n## Lecture Example\n\n“We need **fewer chairs**.” [p. 2]\n\n## Application Question\n\nChoose **fewer** or **less** to complete the sentence:\n\n> We need _____ tables.\n\n## Answer and Evidence\n\n**Answer:** We need **fewer** tables.\n\n**Reasoning:** *Tables* is a countable plural noun, so it takes *fewer*. [p. 1] This follows the lecture’s example of *fewer chairs*. [p. 2]"
+}

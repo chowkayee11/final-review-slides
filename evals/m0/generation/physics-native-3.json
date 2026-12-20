@@ -1,0 +1,17 @@
+{
+  "case": "physics",
+  "arm": "native",
+  "trial": 3,
+  "model": "gpt-6.3-astra",
+  "seconds": 19.088,
+  "usage": {
+    "input_tokens": 19721,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 207,
+    "reasoning_output_tokens": 0
+  },
+  "prompt_sha256": "f104adfc9ba12f14b7b7af7aac3442bc2959d2a028715a0d92b5a9f3593b625d",
+  "pdf_sha256": "30deac42bfc07a9ed5b3aa77d4898d932566fc79ddcec1ac4218b7f1a7910db9",
+  "note": "# Physics Study Note\n\n## 1. Constant Speed (p. 1)\n\n- At constant speed, **distance = speed × time**. (p. 1)\n- Example: Travelling at 3 m/s for 4 s covers \\(3 \\times 4 = 12\\) m. (p. 1)\n\n## 2. Average Speed (p. 2)\n\n- **Average speed = total distance ÷ elapsed time**. (p. 2)\n\n## Application Question\n\nA cyclist travels at a constant speed of 5 m/s for 6 seconds. What distance does the cyclist cover, and what is the average speed?\n\n## Answer and Evidence\n\n- **Distance:** \\(5 \\times 6 = 30\\) m, using the constant-speed formula. (p. 1)\n- **Average speed:** \\(30 \\div 6 = 5\\) m/s, using total distance divided by elapsed time. (p. 2)"
+}

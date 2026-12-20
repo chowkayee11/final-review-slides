@@ -1,0 +1,17 @@
+{
+  "case": "statistics",
+  "arm": "native",
+  "trial": 2,
+  "model": "gpt-6.3-astra",
+  "seconds": 17.986,
+  "usage": {
+    "input_tokens": 19721,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 231,
+    "reasoning_output_tokens": 0
+  },
+  "prompt_sha256": "f104adfc9ba12f14b7b7af7aac3442bc2959d2a028715a0d92b5a9f3593b625d",
+  "pdf_sha256": "db90bc1ccc8c2269fa3229a664c385f74d02299fdef6de762a67cd6d7ae515c0",
+  "note": "# Statistics — Study Notes\n\n## 1. Arithmetic Mean (p. 1)\n\n- The mean is the sum of all values divided by the number of values, where \\(n>0\\). (p. 1)\n  \\[\n  \\bar{x}=\\frac{\\sum_{i=1}^{n}x_i}{n}\n  \\]\n- **Example:** \\(\\text{Mean}(2,4,6)=4\\). (p. 1)\n\n## 2. Adding the Current Mean (p. 2)\n\n- Adding a value equal to the current mean leaves the mean unchanged. (p. 2)\n\n## Application Question\n\nA dataset contains \\(2,4,6\\). What is the new mean after adding \\(4\\)?\n\n## Answer and Evidence\n\n**Answer:** \\(4\\).\n\n**Evidence:** The original mean is \\(4\\) (p. 1). Adding the current mean leaves it unchanged (p. 2).\n\n\\[\n\\frac{2+4+6+4}{4}=\\frac{16}{4}=4\n\\]"
+}

@@ -1,0 +1,17 @@
+{
+  "case": "networks",
+  "arm": "native",
+  "trial": 3,
+  "model": "gpt-6.3-astra",
+  "seconds": 14.358,
+  "usage": {
+    "input_tokens": 19719,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 142,
+    "reasoning_output_tokens": 0
+  },
+  "prompt_sha256": "f104adfc9ba12f14b7b7af7aac3442bc2959d2a028715a0d92b5a9f3593b625d",
+  "pdf_sha256": "ecc662113862837a98a06a1c3e7edc08af5165d6692cafbf5d374af638542c9a",
+  "note": "# Networks — Study Notes\n\n## Key Concepts\n\n### Page 1 — Control Mechanisms\n\n- **Flow control** protects the receiver. (p. 1)\n- **Congestion control** protects the network. (p. 1)\n\n### Page 2 — Receiver Window\n\n- A receiver advertises its available window. (p. 2)\n\n## Application Question\n\nA receiver advertises a small available window. Which control mechanism should the sender use to avoid overwhelming the receiver?\n\n## Answer and Evidence\n\n**Answer:** Flow control.\n\n**Evidence:** Flow control protects the receiver (p. 1), and the receiver advertises its available window (p. 2)."
+}

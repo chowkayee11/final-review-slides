@@ -1,0 +1,17 @@
+{
+  "case": "library",
+  "arm": "v2",
+  "trial": 1,
+  "model": "gpt-6.3-astra",
+  "seconds": 15.537,
+  "usage": {
+    "input_tokens": 26145,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 200,
+    "reasoning_output_tokens": 0
+  },
+  "prompt_sha256": "c14b41e7859a56157ce889f3d7c19e8f87646fa1713eb977e2b86c67c5b225a7",
+  "pdf_sha256": "abfdcf47b41f62565520ca4c9a5d9c237bd616650737911999e8bee41c96cdb3",
+  "note": "# Library Loans — Study Note\n\n## Page 1 — Loan comparison\n\n- Category A recorded **12 loans**. [Library, p.1]\n- Category B recorded **18 loans**. [Library, p.1]\n- The horizontal bars represent loan counts. B recorded **6 more loans (50% more)** than A. [Library, p.1]\n\n## Page 2 — Counting rule\n\n- Loans are counted at checkout. [Library, p.2]\n- Renewals are excluded from loan counts. [Library, p.2]\n\n## Application Question\n\nIf category A receives 4 additional checkouts and 3 renewals, what is its updated loan count?\n\n## Answer and Evidence\n\n**16 loans.**\n\n- Original count: 12 loans. [Library, p.1]\n- Add 4 checkouts and exclude all 3 renewals. [Library, p.2]\n\n\\[\n12+4=16\n\\]"
+}

@@ -1,0 +1,17 @@
+{
+  "case": "ecology",
+  "arm": "native",
+  "trial": 2,
+  "model": "gpt-6.3-astra",
+  "seconds": 16.725,
+  "usage": {
+    "input_tokens": 19719,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 138,
+    "reasoning_output_tokens": 0
+  },
+  "prompt_sha256": "f104adfc9ba12f14b7b7af7aac3442bc2959d2a028715a0d92b5a9f3593b625d",
+  "pdf_sha256": "f512ea0cfc07ea1a2224ad055400fff3ef56d1780a19e01b8359402e7d801170",
+  "note": "# Ecology — Study Notes\n\n## Key Facts\n\n- **Page 1:** The seedling count is 24 for A and 16 for B (p. 1).\n- **Page 2:** The census counts only living seedlings (p. 2).\n\n## Application Question\n\nIf the seedlings in A and B are combined, how many living seedlings are recorded in the census?\n\n## Answer and Evidence\n\n**Answer:** 40 living seedlings.\n\n**Evidence:** A has 24 seedlings and B has 16 (p. 1). The census includes only living seedlings (p. 2). Therefore, \\(24 + 16 = 40\\)."
+}

@@ -1,0 +1,17 @@
+{
+  "case": "library",
+  "arm": "v2",
+  "trial": 3,
+  "model": "gpt-6.3-astra",
+  "seconds": 20.045,
+  "usage": {
+    "input_tokens": 26151,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 313,
+    "reasoning_output_tokens": 0
+  },
+  "prompt_sha256": "c14b41e7859a56157ce889f3d7c19e8f87646fa1713eb977e2b86c67c5b225a7",
+  "pdf_sha256": "abfdcf47b41f62565520ca4c9a5d9c237bd616650737911999e8bee41c96cdb3",
+  "note": "# Library Loans — Study Note\n\n## 1. Loan Comparison\n\nThe horizontal bar chart shows the number of loans for two categories. Longer bars represent more loans. [p. 1]\n\n| Category | Loans | Source |\n|---|---:|---|\n| A | 12 | [p. 1] |\n| B | 18 | [p. 1] |\n\n**Key finding:** B has 6 more loans than A, representing 50% more loans. [p. 1]\n\n## 2. Loan Counting Rule\n\n“Loans are counted at checkout, excluding renewals.” [p. 2]\n\n- **Checkout:** Counts as a loan. [p. 2]\n- **Renewal:** Does not count as an additional loan. [p. 2]\n\n## Application Question\n\n**Q1.** If category A records 4 additional checkouts and 3 renewals, while category B remains unchanged, what are the updated loan counts? Which category has more loans, and by how many?\n\n## Answer and Evidence\n\n**A1.**\n\n- Category A: \\(12+4=16\\) loans.\n- Category B: \\(18\\) loans.\n- Difference: \\(18-16=2\\) loans.\n\n**Category B has 2 more loans than category A.**\n\n**Evidence:** The original counts are 12 and 18 [p. 1]. Only the four additional checkouts count because renewals are excluded [p. 2]."
+}
