@@ -58,3 +58,14 @@ Include:
 - mock-exam blueprint and validation results when applicable
 - map renderer used and fallback reason when applicable
 - final gate table with PASS/PARTIAL/FAIL and evidence
+
+## M1 evidence files (local UTF-8 JSON Lines)
+
+Keep the V2 manifest and coverage.csv. In concept-coverage.jsonl use one row per (concept_id, source_id, page); keep chapter, importance, scope and revision flag consistent across rows. Scope is published, internal (selective delivery only, reason required), or excluded (explicit source reason required). Use internal claims for deferred concepts. In claims.jsonl use stable unique claim_id, one concept_id, exact artifact-relative path and verbatim text substring, physical evidence pairs, kind (fact, formula, number, chart, solution), verdict, evidence finding and history. Split files and claims by delivery scope. History is an ordered array of previous claim snapshots with text, pages, failed verdict and finding. For visual evidence record visual_checked=true only after inspecting the image. Unreviewed records may omit finding. Example:
+
+```json
+{"concept_id":"C1","source_id":"L.pdf","page":1,"chapter":"L","importance":"A","revision":false,"scope":"published"}
+{"claim_id":"K1","concept_id":"C1","artifact":"notes.md","text":"The mean is 4.","pages":[["L.pdf",1]],"kind":"number","verdict":"supported","finding":"Page 1: (2+4+6)/3 = 4.","visual_checked":true,"history":[]}
+```
+
+In coverage-report.md include seed, review method, inventory changes, unique concepts by scope, required and reviewed counts, unreviewed IDs, first/final verdict counts, outstanding locations and repair outcomes. Distinguish checklist completion from independent recall.

@@ -99,6 +99,8 @@ Independently count sources before drafting. Example source-manifest.json: {"sou
 Use visual_check=checked with findings in notes, or not_required for nonvisual pages. Covered rows use A/B/C and concise/comprehensive/deep. Duplicate rows reuse a covered concept_id and cite the original in notes.
 Run `python scripts/validate_coverage.py coverage.csv --manifest source-manifest.json`. Archive both inputs with the report. Structural PASS does not establish citation accuracy or teaching quality.
 
+Read [verification.md](references/verification.md) and freeze the source-derived concept inventory before drafting. Keep the one-row-per-page CSV unchanged.
+
 ### 5. Summarize in strict source order
 
 Apply the subject guidance, competency table, active recall and transfer checks in review-modes.md. Write `final-review` by lecture order, then by page/slide order within each lecture. Do not reorganize the main chapters for thematic elegance. Handle cross-links with “see Lecture X” references rather than moving content.
@@ -139,6 +141,8 @@ Read [mock-exam.md](references/mock-exam.md). Build the blueprint before draftin
 Create new questions or meaningful variants by default. Keep answers separate. Cite sources in the solution document, not the question paper. Validate answerability, uniqueness of single-choice answers, numerical/protocol correctness, mark totals, topic balance, difficulty balance, and absence of unsupported content.
 
 ### 9. Verify and build
+
+Reopen cited pages, verify claim support and concept coverage, repair locally at most twice, and run the evidence validator per [verification.md](references/verification.md). Apply the same checks in memory for an explicitly response-only scope; never claim script execution when unavailable.
 
 Run all gates in [quality-gates.md](references/quality-gates.md). A verifier must compare drafts against source pages and the coverage ledger, not merely review the prose.
 
