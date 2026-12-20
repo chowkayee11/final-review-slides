@@ -4,7 +4,13 @@
 
 `final-review-slides` 是一个适用于 Codex 和 DeepSeek Harness 的期末复习 Skill，可将 PDF 和 PowerPoint 课程讲义整理为带来源引用的完整复习资料，并根据 Revision、Quiz、作业及往年题生成模拟试卷。它支持中文、英文和中英混合课程，同时保留原始授课顺序、专业术语、公式以及可追溯的页码或幻灯片引用。
 
-## v2 快速开始
+## M1 · 知识点与引用核验
+
+六种复习模式的调用方式不变。生成前先列出应讲知识点，成稿后回查原页。重点、公式、数值、图表和题解逐项检查，其他陈述按章节抽样。最多局部修复两轮，仍未解决的冲突保留在报告中。
+
+文件交付时，将[两份 JSONL 核验记录](references/output-schemas.md)与清单、CSV 和草稿放在同一输出目录。页级校验后运行 `python scripts/validate_claims.py /path/to/output --seed 42`。非零退出码会阻止完整通过。脚本核对记录和原文位置，宿主负责[回读证据](references/verification.md)。旧版页账本不能单独证明 M1 已通过。参见[对照实验](evals/m1/README.md)。
+
+## 快速开始
 
 安装后，附上 PDF 或 PPTX 课件，在 Codex 中输入以下提示。DeepSeek Harness 用户将开头替换为 `/final-review-slides`。
 
@@ -251,6 +257,7 @@ final-review-slides/
 │   ├── build-smoke-test.tex
 │   └── review-template.tex
 ├── references/
+│   ├── verification.md
 │   ├── checkpointing.md
 │   ├── document-design.md
 │   ├── review-modes.md
@@ -263,6 +270,7 @@ final-review-slides/
 ├── tests/
 └── scripts/
     ├── build_manifest.py
+    ├── validate_claims.py
     └── validate_coverage.py
 ```
 

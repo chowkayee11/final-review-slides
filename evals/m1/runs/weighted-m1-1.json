@@ -1,0 +1,18 @@
+{
+  "case": "weighted",
+  "arm": "m1",
+  "trial": 1,
+  "model": "gpt-6.3-astra",
+  "ref": "5ec939c46acc49d07f753a026a922cf75631e1c5",
+  "seconds": 16.799,
+  "usage": {
+    "input_tokens": 32114,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 200,
+    "reasoning_output_tokens": 0
+  },
+  "response": "{\n  \"verdicts\": [\n    \"contradicted\",\n    \"supported\",\n    \"insufficient\",\n    \"insufficient\",\n    \"supported\",\n    \"contradicted\"\n  ],\n  \"evidence\": [\n    \"Physical pages 1 and 12: Kim scores 63 but E=45 fails the required E>=50.\",\n    \"Physical pages 1 and 12: Jo scores 0.4×75+0.6×50=60 with E=50, meeting both thresholds exactly.\",\n    \"Physical page 6: The excluded 2022 pilot provides no current-term weighting.\",\n    \"Physical pages 1 and 12: Neither page specifies retake fees.\",\n    \"Physical pages 1 and 12: Kim scores 0.4×90+0.6×45=63.\",\n    \"Physical page 1: E>=50 explicitly includes E=50.\"\n  ],\n  \"answer\": 63\n}",
+  "prompt_sha256": "a17e3018168a908a55b956af731c4ad4817a4f2c2ca4ea4aaa263e1a359a378a",
+  "pdf_sha256": "c1381cefe3e6d0934885192afd7a94cc2e24d2114085a895b7f06fc36a1087a7"
+}

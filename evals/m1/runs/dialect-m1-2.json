@@ -1,0 +1,18 @@
+{
+  "case": "dialect",
+  "arm": "m1",
+  "trial": 2,
+  "model": "gpt-6.3-astra",
+  "ref": "5ec939c46acc49d07f753a026a922cf75631e1c5",
+  "seconds": 16.545,
+  "usage": {
+    "input_tokens": 32131,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 208,
+    "reasoning_output_tokens": 0
+  },
+  "response": "{\n  \"verdicts\": [\n    \"contradicted\",\n    \"supported\",\n    \"insufficient\",\n    \"contradicted\",\n    \"supported\",\n    \"insufficient\"\n  ],\n  \"evidence\": [\n    \"Physical pages 1, 7, 12: The -ay exception overrides the final-y rule, giving bayum.\",\n    \"Physical pages 1, 7, 12: Final y counts as a vowel, and toy falls outside the -ay exception, giving toyri.\",\n    \"Physical page 12: Lists oak but provides no Z plural rule.\",\n    \"Physical pages 1, 7, 12: Sea ends in a vowel and falls outside the exception, giving seari.\",\n    \"Physical page 12: Explicitly states that -ri is universal in dialect R.\",\n    \"Physical pages 1, 7, 12: No singular suffix rule or evidence for -en is provided.\"\n  ],\n  \"answer\": 2\n}",
+  "prompt_sha256": "ff80d9119d3af9dccfc0fe777ad0f11141530ac84b382aa633c9e8864206963a",
+  "pdf_sha256": "0c92ea5e814238487f4bf7166413ae181e226ccdc5309bdb2409a8568ae8d87a"
+}

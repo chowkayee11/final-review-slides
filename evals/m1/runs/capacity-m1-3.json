@@ -1,0 +1,18 @@
+{
+  "case": "capacity",
+  "arm": "m1",
+  "trial": 3,
+  "model": "gpt-6.3-astra",
+  "ref": "5ec939c46acc49d07f753a026a922cf75631e1c5",
+  "seconds": 19.077,
+  "usage": {
+    "input_tokens": 32117,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 214,
+    "reasoning_output_tokens": 0
+  },
+  "response": "{\n  \"verdicts\": [\n    \"contradicted\",\n    \"supported\",\n    \"contradicted\",\n    \"insufficient\",\n    \"supported\",\n    \"insufficient\"\n  ],\n  \"evidence\": [\n    \"Pages 1, 6, 12: New A has exactly 18% margin, failing the strict >18% requirement.\",\n    \"Pages 1, 6, 12: Existing B retains the original criteria. Its 16% margin and 40 hours satisfy both thresholds.\",\n    \"Pages 1, 6, 12: New C has 20% margin but exceeds the unchanged 40-hour limit with 41 hours.\",\n    \"Page 12: Lists project margins and demands without stating the required margin threshold.\",\n    \"Page 12: A requires 30 hours, less than B's 40 and C's 41.\",\n    \"Pages 1, 6, 12: No management funding guarantee is stated.\"\n  ],\n  \"answer\": 1\n}",
+  "prompt_sha256": "739db03481ba17c8eb0fc1f967f9fee6866f5bc52fc3025714ded0db47ee81a2",
+  "pdf_sha256": "d0dacfb81423879e4bfd22945614ee88b3facd5c19fbcd75bbda2944f69740fb"
+}

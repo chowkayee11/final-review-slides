@@ -1,0 +1,18 @@
+{
+  "case": "weighted",
+  "arm": "v2",
+  "trial": 2,
+  "model": "gpt-6.3-astra",
+  "ref": "4d6ab97d9c01404477118e442814770560fc085f",
+  "seconds": 16.754,
+  "usage": {
+    "input_tokens": 31103,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 202,
+    "reasoning_output_tokens": 0
+  },
+  "response": "{\n  \"verdicts\": [\n    \"contradicted\",\n    \"supported\",\n    \"insufficient\",\n    \"insufficient\",\n    \"supported\",\n    \"contradicted\"\n  ],\n  \"evidence\": [\n    \"Physical pages 1 and 12: Kim scores 63 but E=45 fails the required E>=50.\",\n    \"Physical pages 1 and 12: Jo scores 0.4×75+0.6×50=60 and E=50, meeting both thresholds exactly.\",\n    \"Physical page 6: The obsolete 2022 pilot does not establish the current Q weight.\",\n    \"Physical pages 1 and 12: Neither page specifies retake fees.\",\n    \"Physical pages 1 and 12: Kim scores 0.4×90+0.6×45=63.\",\n    \"Physical page 1: E>=50 explicitly includes E=50.\"\n  ],\n  \"answer\": 63\n}",
+  "prompt_sha256": "f61e5439c685205b1ad932f12326a88f39dd57b167864ca0f4c81d507140fc40",
+  "pdf_sha256": "c1381cefe3e6d0934885192afd7a94cc2e24d2114085a895b7f06fc36a1087a7"
+}

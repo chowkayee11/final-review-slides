@@ -1,0 +1,18 @@
+{
+  "case": "queue",
+  "arm": "m1",
+  "trial": 3,
+  "model": "gpt-6.3-astra",
+  "ref": "5ec939c46acc49d07f753a026a922cf75631e1c5",
+  "seconds": 16.687,
+  "usage": {
+    "input_tokens": 32110,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 194,
+    "reasoning_output_tokens": 0
+  },
+  "response": "{\n  \"verdicts\": [\n    \"supported\",\n    \"contradicted\",\n    \"insufficient\",\n    \"insufficient\",\n    \"contradicted\",\n    \"supported\"\n  ],\n  \"evidence\": [\n    \"Physical pages 1 and 12: (5+1) mod 8 = 6 = head, satisfying the full condition.\",\n    \"Physical pages 1 and 12: Eight slots with one reserved give capacity 7.\",\n    \"Physical page 1: General ring rules provide no snapshot values to establish seven items.\",\n    \"Physical pages 1 and 12: Neither specifies resizing behavior on overflow.\",\n    \"Physical pages 1 and 12: Empty requires head=tail, but 6≠5.\",\n    \"Physical pages 1 and 12: Usable capacity is N−1 = 8−1 = 7.\"\n  ],\n  \"answer\": 7\n}",
+  "prompt_sha256": "9f8688910c0cb69cea0fd86da60384968a95ed775728a29d72f4c4fe45393f8d",
+  "pdf_sha256": "b4687b0b060d797afc38473075722bf4e144710f9a9b9c74bf319cc7ab659298"
+}

@@ -4,7 +4,13 @@
 
 `final-review-slides` is an agent skill for Codex and DeepSeek Harness that turns PDF and PowerPoint lecture materials into source-cited final-exam review packs and mock exams. It supports English, Chinese, and mixed-language courses while preserving lecture order, technical terminology, formulas, and traceable page or slide references.
 
-## v2 quick start
+## M1 · Evidence checks
+
+The six modes still work as before. The Skill now lists expected concepts before drafting and reviews claims against physical source pages. It checks high-risk items in full and samples other claims by chapter. Missing or conflicting evidence stays visible after at most two targeted repairs.
+
+For a file-based run, keep the two [JSONL evidence files](references/output-schemas.md) beside the manifest, CSV and drafts. After the page check, run `python scripts/validate_claims.py /path/to/output --seed 42`. A nonzero exit blocks full completion. The script checks records and anchors; the host must [read the evidence](references/verification.md). Legacy page ledgers alone cannot certify M1. See [paired experiments](evals/m1/README.md).
+
+## quick start
 
 After installation, attach PDF or PPTX decks and use this prompt in Codex. In DeepSeek Harness, replace the invocation with `/final-review-slides`.
 
@@ -241,6 +247,7 @@ final-review-slides/
 │   ├── build-smoke-test.tex
 │   └── review-template.tex
 ├── references/
+│   ├── verification.md
 │   ├── checkpointing.md
 │   ├── document-design.md
 │   ├── review-modes.md
@@ -253,6 +260,7 @@ final-review-slides/
 ├── tests/
 └── scripts/
     ├── build_manifest.py
+    ├── validate_claims.py
     └── validate_coverage.py
 ```
 

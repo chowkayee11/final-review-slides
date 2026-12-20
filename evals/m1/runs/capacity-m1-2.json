@@ -1,0 +1,18 @@
+{
+  "case": "capacity",
+  "arm": "m1",
+  "trial": 2,
+  "model": "gpt-6.3-astra",
+  "ref": "5ec939c46acc49d07f753a026a922cf75631e1c5",
+  "seconds": 23.113,
+  "usage": {
+    "input_tokens": 32119,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 212,
+    "reasoning_output_tokens": 0
+  },
+  "response": "{\n  \"verdicts\": [\n    \"contradicted\",\n    \"supported\",\n    \"contradicted\",\n    \"insufficient\",\n    \"supported\",\n    \"insufficient\"\n  ],\n  \"evidence\": [\n    \"Pages 1, 6, 12: New A's 18% margin fails the strictly above 18% requirement.\",\n    \"Pages 1, 6, 12: Existing B meets the unchanged requirements of margin ≥15% and demand ≤40 hours with 16% and 40 hours.\",\n    \"Pages 1, 6, 12: New C's 41 hours exceed the unchanged 40-hour limit.\",\n    \"Page 12: Lists project margins and demands but states no minimum margin requirement.\",\n    \"Page 12: A demands 30 hours, compared with B's 40 and C's 41.\",\n    \"Pages 1, 6, 12: No management funding guarantee is stated.\"\n  ],\n  \"answer\": 1\n}",
+  "prompt_sha256": "739db03481ba17c8eb0fc1f967f9fee6866f5bc52fc3025714ded0db47ee81a2",
+  "pdf_sha256": "d0dacfb81423879e4bfd22945614ee88b3facd5c19fbcd75bbda2944f69740fb"
+}

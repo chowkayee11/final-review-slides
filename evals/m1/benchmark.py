@@ -9,7 +9,6 @@ import sys
 import tempfile
 import time
 
-from reportlab.pdfgen.canvas import Canvas
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
@@ -30,6 +29,7 @@ def instructions(ref):
 
 def render(case, folder):
     import textwrap
+    from reportlab.pdfgen.canvas import Canvas
     pdf = folder/'lecture.pdf'
     page = Canvas(str(pdf), pagesize=(520,205), invariant=1)
     for n in range(1,13):

@@ -1,0 +1,18 @@
+{
+  "case": "archive",
+  "arm": "v2",
+  "trial": 1,
+  "model": "gpt-6.3-astra",
+  "ref": "4d6ab97d9c01404477118e442814770560fc085f",
+  "seconds": 19.514,
+  "usage": {
+    "input_tokens": 31084,
+    "cached_input_tokens": 17408,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 165,
+    "reasoning_output_tokens": 0
+  },
+  "response": "{\n  \"verdicts\": [\"uncertain\", \"supported\", \"insufficient\", \"contradicted\", \"insufficient\", \"supported\"],\n  \"evidence\": [\n    \"Physical page 6: North dates L to 1911 and South to 1913. Neither witness has precedence.\",\n    \"Physical pages 1 and 6: A signature establishes authorship, and Ari signed L.\",\n    \"Physical pages 1 and 12: M is unsigned. Quoting Ari does not establish authorship.\",\n    \"Physical page 12: M is explicitly unsigned.\",\n    \"Physical page 1: The signature rule does not identify who signed L.\",\n    \"Physical page 6: South explicitly dates L to 1913.\"\n  ],\n  \"answer\": 1\n}",
+  "prompt_sha256": "5bf937f1077f47e1a9186d72c477c4c3de98f77ab64b1580ae7d7ffb323bd15b",
+  "pdf_sha256": "763d09a807142e6c7728fc01db27d076a16f7610d45f7b2a1406649cf6c187ad"
+}

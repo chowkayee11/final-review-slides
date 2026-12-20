@@ -1,0 +1,18 @@
+{
+  "case": "inflation",
+  "arm": "m1",
+  "trial": 2,
+  "model": "gpt-6.3-astra",
+  "ref": "5ec939c46acc49d07f753a026a922cf75631e1c5",
+  "seconds": 24.276,
+  "usage": {
+    "input_tokens": 32114,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 203,
+    "reasoning_output_tokens": 0
+  },
+  "response": "{\n  \"verdicts\": [\n    \"supported\",\n    \"contradicted\",\n    \"insufficient\",\n    \"insufficient\",\n    \"supported\",\n    \"contradicted\"\n  ],\n  \"evidence\": [\n    \"Physical page 1 shows nominal revenue rising from 100 to 120 thousand, a 20% increase.\",\n    \"Physical page 1 gives real revenue of 120/1.25 = 96 thousand, a 4% decline.\",\n    \"Physical page 7 reports a different city's nominal increase of 25% and provides no evidence for B's real revenue.\",\n    \"Physical page 1 contains no tax data or evidence of causation.\",\n    \"Physical page 1 gives (120/1.25 - 100)/100 = -4%.\",\n    \"Physical page 1 shows the longer horizontal bar representing 120 thousand, above the shorter bar's 100 thousand in value.\"\n  ],\n  \"answer\": 96\n}",
+  "prompt_sha256": "189aa73a87d52f66f8de84dcec92397af123513ca664f3a05f9d5f43a88e3650",
+  "pdf_sha256": "9068f45deba0a6817c77f8c6d920a3ecc2034682f1a6028c3ba2a68034dbc1ba"
+}

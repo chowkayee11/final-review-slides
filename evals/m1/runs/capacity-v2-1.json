@@ -1,0 +1,18 @@
+{
+  "case": "capacity",
+  "arm": "v2",
+  "trial": 1,
+  "model": "gpt-6.3-astra",
+  "ref": "4d6ab97d9c01404477118e442814770560fc085f",
+  "seconds": 17.704,
+  "usage": {
+    "input_tokens": 31100,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 182,
+    "reasoning_output_tokens": 0
+  },
+  "response": "{\"verdicts\":[\"contradicted\",\"supported\",\"contradicted\",\"insufficient\",\"supported\",\"insufficient\"],\"evidence\":[\"Physical pages 1, 6, 12: New A's 18% margin fails the amended strict >18% requirement.\",\"Physical pages 1, 6, 12: Existing B meets the unchanged ≥15% margin and ≤40-hour limits with 16% and 40 hours.\",\"Physical pages 1, 6, 12: New C's 41 hours exceed the unchanged 40-hour limit.\",\"Physical page 12: Project data alone establish no margin requirement.\",\"Physical page 12: A requires 30 hours, compared with B's 40 and C's 41.\",\"Physical pages 1, 6, 12: Neither the acceptance rules nor the project data establish a funding guarantee.\"],\"answer\":1}",
+  "prompt_sha256": "1d42d3a9c8411fd02007d57f38d2eed37a28cf01c62ec76c99b336a28491ce42",
+  "pdf_sha256": "d0dacfb81423879e4bfd22945614ee88b3facd5c19fbcd75bbda2944f69740fb"
+}

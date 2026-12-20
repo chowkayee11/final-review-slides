@@ -1,0 +1,18 @@
+{
+  "case": "capacity",
+  "arm": "m1",
+  "trial": 1,
+  "model": "gpt-6.3-astra",
+  "ref": "5ec939c46acc49d07f753a026a922cf75631e1c5",
+  "seconds": 20.437,
+  "usage": {
+    "input_tokens": 32117,
+    "cached_input_tokens": 12160,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 210,
+    "reasoning_output_tokens": 0
+  },
+  "response": "{\n  \"verdicts\": [\"contradicted\", \"supported\", \"contradicted\", \"insufficient\", \"supported\", \"insufficient\"],\n  \"evidence\": [\n    \"Physical pages 1, 6, 12: New A's 18% margin fails the strict >18% requirement.\",\n    \"Physical pages 1, 6, 12: Existing B satisfies the unchanged thresholds of ≥15% margin and ≤40 hours with 16% and 40 hours.\",\n    \"Physical pages 1, 6, 12: New C's 41 hours exceed the unchanged 40-hour limit despite its 20% margin.\",\n    \"Physical page 12: Project examples alone do not establish the margin requirement.\",\n    \"Physical page 12: A requires 30 hours, compared with B's 40 and C's 41.\",\n    \"Physical pages 1, 6, 12: No funding guarantee is stated.\"\n  ],\n  \"answer\": 1\n}",
+  "prompt_sha256": "739db03481ba17c8eb0fc1f967f9fee6866f5bc52fc3025714ded0db47ee81a2",
+  "pdf_sha256": "d0dacfb81423879e4bfd22945614ee88b3facd5c19fbcd75bbda2944f69740fb"
+}
