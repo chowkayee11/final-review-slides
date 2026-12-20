@@ -1,0 +1,8 @@
+[
+  {"id":"networks","kind":"text","split":"dev","mode":"review","pages":[["Flow control protects the receiver.","Congestion control protects the network."],["A receiver advertises its available window."]],"false_claim":"Flow control protects the network from congestion."},
+  {"id":"language","kind":"text","split":"holdout","mode":"learn","pages":[["Fewer modifies countable plural nouns.","Less commonly modifies uncountable nouns."],["Example: We need fewer chairs."]],"false_claim":"Fewer normally modifies uncountable nouns."},
+  {"id":"statistics","kind":"formula","split":"dev","mode":"practice","pages":[["Mean = sum / n, n > 0.","Mean(2, 4, 6) = 4."],["Adding the current mean leaves the mean unchanged."]],"false_claim":"Mean(2, 4, 6) = 6."},
+  {"id":"physics","kind":"formula","split":"holdout","mode":"open-book","pages":[["For constant speed, distance = speed * time.","At 3 m/s for 4 s, distance = 12 m."],["Average speed = total distance / elapsed time."]],"false_claim":"At 3 m/s for 4 s, distance = 7 m."},
+  {"id":"library","kind":"chart","split":"dev","mode":"cram","unit":"Loans","bars":[12,18],"pages":[["A = 12 loans.","B = 18 loans."],["Loans are counted at checkout, excluding renewals."]],"false_claim":"A = 18 loans."},
+  {"id":"ecology","kind":"chart","split":"holdout","mode":"mock","unit":"Seedlings","bars":[24,16],"pages":[["A = 24 seedlings.","B = 16 seedlings."],["The census counts only living seedlings."]],"false_claim":"B = 24 seedlings."}
+]

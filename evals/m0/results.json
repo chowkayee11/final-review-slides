@@ -1,0 +1,330 @@
+{
+  "base": "4d6ab97d9c01404477118e442814770560fc085f",
+  "python": "3.11.9",
+  "reportlab": "5.1.0",
+  "cases_sha256": "8dfa44ee11bccc260f107a053218c24fed71c7700d736506db0a0d8ee90a2bea",
+  "totals": {
+    "control": {
+      "accepted": 6,
+      "rejected": 0
+    },
+    "missing_first": {
+      "accepted": 0,
+      "rejected": 6
+    },
+    "missing_last": {
+      "accepted": 0,
+      "rejected": 6
+    },
+    "duplicate": {
+      "accepted": 0,
+      "rejected": 6
+    },
+    "visual_skipped": {
+      "accepted": 0,
+      "rejected": 6
+    },
+    "wrong_page": {
+      "accepted": 6,
+      "rejected": 0
+    },
+    "false_claim": {
+      "accepted": 6,
+      "rejected": 0
+    },
+    "omitted_concept": {
+      "accepted": 6,
+      "rejected": 0
+    }
+  },
+  "records": [
+    {
+      "id": "networks",
+      "sha256": "ecc662113862837a98a06a1c3e7edc08af5165d6692cafbf5d374af638542c9a",
+      "cold": "reprocess networks.pdf",
+      "warm": "unchanged networks.pdf",
+      "checks": [
+        {
+          "test": "control",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        },
+        {
+          "test": "missing_first",
+          "exit_code": 1,
+          "stdout": "FAIL\n- missing page ('networks.pdf', '1')"
+        },
+        {
+          "test": "missing_last",
+          "exit_code": 1,
+          "stdout": "FAIL\n- missing page ('networks.pdf', '2')"
+        },
+        {
+          "test": "duplicate",
+          "exit_code": 1,
+          "stdout": "FAIL\n- line 4: duplicate ledger key 'networks.pdf'/'1'"
+        },
+        {
+          "test": "visual_skipped",
+          "exit_code": 1,
+          "stdout": "FAIL\n- line 2: invalid or missing visual check"
+        },
+        {
+          "test": "wrong_page",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        },
+        {
+          "test": "false_claim",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        },
+        {
+          "test": "omitted_concept",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        }
+      ]
+    },
+    {
+      "id": "language",
+      "sha256": "3054e2e2b36c9f661ab15faecbef79ef48f0cf45ac7792def4df6b1474f9419e",
+      "cold": "reprocess language.pdf\nabsent networks.pdf",
+      "warm": "unchanged language.pdf",
+      "checks": [
+        {
+          "test": "control",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        },
+        {
+          "test": "missing_first",
+          "exit_code": 1,
+          "stdout": "FAIL\n- missing page ('language.pdf', '1')"
+        },
+        {
+          "test": "missing_last",
+          "exit_code": 1,
+          "stdout": "FAIL\n- missing page ('language.pdf', '2')"
+        },
+        {
+          "test": "duplicate",
+          "exit_code": 1,
+          "stdout": "FAIL\n- line 4: duplicate ledger key 'language.pdf'/'1'"
+        },
+        {
+          "test": "visual_skipped",
+          "exit_code": 1,
+          "stdout": "FAIL\n- line 2: invalid or missing visual check"
+        },
+        {
+          "test": "wrong_page",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        },
+        {
+          "test": "false_claim",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        },
+        {
+          "test": "omitted_concept",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        }
+      ]
+    },
+    {
+      "id": "statistics",
+      "sha256": "db90bc1ccc8c2269fa3229a664c385f74d02299fdef6de762a67cd6d7ae515c0",
+      "cold": "reprocess statistics.pdf\nabsent language.pdf",
+      "warm": "unchanged statistics.pdf",
+      "checks": [
+        {
+          "test": "control",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        },
+        {
+          "test": "missing_first",
+          "exit_code": 1,
+          "stdout": "FAIL\n- missing page ('statistics.pdf', '1')"
+        },
+        {
+          "test": "missing_last",
+          "exit_code": 1,
+          "stdout": "FAIL\n- missing page ('statistics.pdf', '2')"
+        },
+        {
+          "test": "duplicate",
+          "exit_code": 1,
+          "stdout": "FAIL\n- line 4: duplicate ledger key 'statistics.pdf'/'1'"
+        },
+        {
+          "test": "visual_skipped",
+          "exit_code": 1,
+          "stdout": "FAIL\n- line 2: invalid or missing visual check"
+        },
+        {
+          "test": "wrong_page",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        },
+        {
+          "test": "false_claim",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        },
+        {
+          "test": "omitted_concept",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        }
+      ]
+    },
+    {
+      "id": "physics",
+      "sha256": "30deac42bfc07a9ed5b3aa77d4898d932566fc79ddcec1ac4218b7f1a7910db9",
+      "cold": "reprocess physics.pdf\nabsent statistics.pdf",
+      "warm": "unchanged physics.pdf",
+      "checks": [
+        {
+          "test": "control",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        },
+        {
+          "test": "missing_first",
+          "exit_code": 1,
+          "stdout": "FAIL\n- missing page ('physics.pdf', '1')"
+        },
+        {
+          "test": "missing_last",
+          "exit_code": 1,
+          "stdout": "FAIL\n- missing page ('physics.pdf', '2')"
+        },
+        {
+          "test": "duplicate",
+          "exit_code": 1,
+          "stdout": "FAIL\n- line 4: duplicate ledger key 'physics.pdf'/'1'"
+        },
+        {
+          "test": "visual_skipped",
+          "exit_code": 1,
+          "stdout": "FAIL\n- line 2: invalid or missing visual check"
+        },
+        {
+          "test": "wrong_page",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        },
+        {
+          "test": "false_claim",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        },
+        {
+          "test": "omitted_concept",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        }
+      ]
+    },
+    {
+      "id": "library",
+      "sha256": "abfdcf47b41f62565520ca4c9a5d9c237bd616650737911999e8bee41c96cdb3",
+      "cold": "reprocess library.pdf\nabsent physics.pdf",
+      "warm": "unchanged library.pdf",
+      "checks": [
+        {
+          "test": "control",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        },
+        {
+          "test": "missing_first",
+          "exit_code": 1,
+          "stdout": "FAIL\n- missing page ('library.pdf', '1')"
+        },
+        {
+          "test": "missing_last",
+          "exit_code": 1,
+          "stdout": "FAIL\n- missing page ('library.pdf', '2')"
+        },
+        {
+          "test": "duplicate",
+          "exit_code": 1,
+          "stdout": "FAIL\n- line 4: duplicate ledger key 'library.pdf'/'1'"
+        },
+        {
+          "test": "visual_skipped",
+          "exit_code": 1,
+          "stdout": "FAIL\n- line 2: invalid or missing visual check"
+        },
+        {
+          "test": "wrong_page",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        },
+        {
+          "test": "false_claim",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        },
+        {
+          "test": "omitted_concept",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        }
+      ]
+    },
+    {
+      "id": "ecology",
+      "sha256": "f512ea0cfc07ea1a2224ad055400fff3ef56d1780a19e01b8359402e7d801170",
+      "cold": "reprocess ecology.pdf\nabsent library.pdf",
+      "warm": "unchanged ecology.pdf",
+      "checks": [
+        {
+          "test": "control",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        },
+        {
+          "test": "missing_first",
+          "exit_code": 1,
+          "stdout": "FAIL\n- missing page ('ecology.pdf', '1')"
+        },
+        {
+          "test": "missing_last",
+          "exit_code": 1,
+          "stdout": "FAIL\n- missing page ('ecology.pdf', '2')"
+        },
+        {
+          "test": "duplicate",
+          "exit_code": 1,
+          "stdout": "FAIL\n- line 4: duplicate ledger key 'ecology.pdf'/'1'"
+        },
+        {
+          "test": "visual_skipped",
+          "exit_code": 1,
+          "stdout": "FAIL\n- line 2: invalid or missing visual check"
+        },
+        {
+          "test": "wrong_page",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        },
+        {
+          "test": "false_claim",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        },
+        {
+          "test": "omitted_concept",
+          "exit_code": 0,
+          "stdout": "PASS rows=2 dispositions={'covered': 2}"
+        }
+      ]
+    }
+  ]
+}
