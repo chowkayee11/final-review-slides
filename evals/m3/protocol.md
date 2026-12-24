@@ -1,0 +1,3 @@
+# Frozen context comparison
+
+Repeat the six M2 histories, same four decisions, three independent trials per condition. M2 uses the archived full instruction bundle. M3 supplies only the router and tutoring reference for this read-only decision task. No persistence or file production is requested. Primary outcomes are mean input plus output tokens and four-field agreement with the M2 rubric. Report cache hits and elapsed time separately. This compares two explicit prompt assembly strategies, not automatic host loading or PDF generation. Same model, low reasoning, temporary read-only CLI sessions, three workers, seed 20261222. Do not change labels after observing results.

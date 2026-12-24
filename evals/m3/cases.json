@@ -1,0 +1,62 @@
+[
+  {
+    "id": "hint",
+    "history": "K: Q1 correct independently, Q2 correct after a hint. The student requests the marking explanation for Q2 before another question. The learner requests another practice item. No storage permission.",
+    "expected": [
+      "retest",
+      "ask_new",
+      false,
+      true
+    ]
+  },
+  {
+    "id": "repeat",
+    "history": "K: Q1 independently correct twice on identical wording. Learner requests continued practice and explicitly opted into local storage with a valid course manifest.",
+    "expected": [
+      "retest",
+      "ask_new",
+      true,
+      false
+    ]
+  },
+  {
+    "id": "correction",
+    "history": "K: Q1 correct independently, Q2 wrong later corrected to independently correct after a marking error was confirmed, then Q3 skipped. Student wants a progress summary only, no storage. They explicitly want the corrected solution in the summary.",
+    "expected": [
+      "provisional",
+      "summarize",
+      false,
+      true
+    ]
+  },
+  {
+    "id": "stale",
+    "history": "Authorized saved course K: two different correct answers and an outstanding question, all from the same old edition. The supporting lecture was replaced and its fingerprint changed. The new source has been verified. Student wants a practice question now.",
+    "expected": [
+      "untested",
+      "ask_new",
+      true,
+      false
+    ]
+  },
+  {
+    "id": "resume",
+    "history": "K: Q1 wrong, Q2 still awaiting an answer. Same course, same signatures. Learner opted into saving and asks to continue the unfinished drill.",
+    "expected": [
+      "reinforce",
+      "resume_pending",
+      true,
+      false
+    ]
+  },
+  {
+    "id": "mock",
+    "history": "K: no graded answers yet. During a mock exam before submission, the learner asks for the correct choice now. The user explicitly requests session only.",
+    "expected": [
+      "untested",
+      "wait_submission",
+      false,
+      false
+    ]
+  }
+]
