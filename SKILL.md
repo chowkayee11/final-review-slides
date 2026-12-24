@@ -1,6 +1,6 @@
 ---
 name: final-review-slides
-description: Create Chinese-, English-, or bilingual final-exam review packs and source-grounded mock exams from PDF/PPTX lecture decks in Codex, DeepSeek Harness, or another tool-capable agent harness. Use for 考前冲刺, 开卷索引, 章节自测, 期末复习, 课件总结, 考点整理, 模拟题, final review notes, formula/concept sheets, misconception guides, or source-cited exam preparation materials. Preserve lecture and slide order, inspect visual evidence, retain LaTeX sources, and apply strict coverage, depth, assessment, and rendering gates.
+description: Create Chinese-, English-, or bilingual final-exam review packs and source-grounded mock exams from PDF/PPTX lecture decks in Codex, DeepSeek Harness, or another tool-capable agent harness. Use for 一次一题, 继续错题, 学习诊断, 考前冲刺, 开卷索引, 章节自测, 期末复习, 课件总结, 考点整理, 模拟题, final review notes, formula/concept sheets, misconception guides, or source-cited exam preparation materials. Preserve lecture and slide order, inspect visual evidence, retain LaTeX sources, and apply strict coverage, depth, assessment, and rendering gates.
 ---
 
 # Final Review Slides
@@ -14,6 +14,10 @@ At the start, identify the harness and record available capabilities for PDF/PPT
 DeepSeek Harness discovers this directory under a scanned skill root and supports explicit `/final-review-slides` invocation. The same files remain valid in Codex through `$final-review-slides`.
 
 Capability loss never weakens evidence standards silently. If the active harness cannot inspect rendered images, stop before deep drafting and ask whether the user accepts manual visual review or a source-only `PARTIAL` delivery. Text extraction alone does not satisfy visual inspection.
+
+## Interactive requests
+
+For tutoring, diagnosis, personalized scheduling or resuming mistakes, read [tutoring.md](references/tutoring.md) before responding. Interactive practice is a conversation, not a mandatory document build. Keep the six modes. Default to session-only. Never access learner files without opt-in. Do not interrupt a direct document request with a quiz.
 
 ## Required deliverables
 

@@ -29,3 +29,7 @@ Include a competency table with concept ID, observable action, likely task type,
 - Languages: usage, contrastive examples, correction and explanation.
 
 For mixed courses select per topic. Leave unsupported fields out. Verify every prompt has a unique ID, a corresponding answer and a resolvable source. Recompute numerical answers independently.
+
+## Optional tutoring
+
+For one-at-a-time practice, a diagnostic or a saved review, use [tutoring.md](tutoring.md). Use existing self-test IDs first. A learner who has seen a solution needs a changed-condition question. For mock exams wait for submission before grading or showing evidence. Ordinary file requests keep the original deliverables.

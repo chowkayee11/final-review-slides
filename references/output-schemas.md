@@ -69,3 +69,19 @@ Keep the V2 manifest and coverage.csv. In concept-coverage.jsonl use one row per
 ```
 
 In coverage-report.md include seed, review method, inventory changes, unique concepts by scope, required and reviewed counts, unreviewed IDs, first/final verdict counts, outstanding locations and repair outcomes. Distinguish checklist completion from independent recall.
+
+## M2 private state
+
+learner-state.json schema 1 stores course_id, events, pending and plan separately from progress.json. Manifest source IDs map to SHA-256 values. Use one JSON object per invocation. A fresh attempt needs a new ID. A correction retains the original attempt time. Status omits the rubric. Topic IDs and estimates come from verified course content. Omit minutes for an untimed plan.
+
+```jsonl
+{"action":"status"}
+{"action":"ask","question_id":"Q1","concept_id":"C","source_ids":["L.pdf"],"prompt":"Find the mean of 2 and 4.","rubric":"3 by sum/count, L.pdf p.1"}
+{"action":"hint","question_id":"Q1"}
+{"action":"answer","question_id":"Q1","attempt_id":"A1","result":"wrong","error":"calculation"}
+{"action":"correct","attempt_id":"A1","replacement_id":"A2","result":"correct"}
+{"action":"plan","minutes":12,"topics":[{"id":"B","importance":"B","minutes":4},{"id":"C","importance":"A","minutes":8,"requires":["B"]}]}
+{"action":"reset"}
+```
+
+Results: correct, wrong, skip, unclear. Optional error: concept, calculation, prerequisite, reading, unknown. Read tasks in insertion order. Replan after source changes, answers or corrections. Never run reset as part of an example.
