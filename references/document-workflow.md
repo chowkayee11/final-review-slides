@@ -40,7 +40,7 @@ Accept one or more `.pdf` or `.pptx` lecture decks. Also ingest, when supplied:
 
 Accept `language: auto | zh | en | bilingual`. Do not block when the user omits it: default `auto` to Chinese explanations while retaining English definitions, technical terms, proper names, abbreviations, variables, and exam-relevant original wording. If the user requests “follow the source”, use the detected dominant language. Record the resolved mode in `coverage-report.md`.
 
-Accept `depth: concise | comprehensive | deep`; default to `comprehensive`. `final-review` is a teaching document, not a compressed outline. The depth option does not authorize omissions.
+Read [adaptive-review.md](adaptive-review.md) at intake for onboarding, progress, first-chapter preview and subject-specific answers. Accept `depth: auto | concise | comprehensive | deep`. Default to `auto`. `final-review` is a teaching document, not a compressed outline. The depth option does not authorize omissions.
 
 Read [bilingual-writing.md](bilingual-writing.md) when deciding terminology. Read [source-and-priority.md](source-and-priority.md) before assigning exam importance. Read [output-schemas.md](output-schemas.md) before drafting. Read [build-and-render.md](build-and-render.md) before creating full drafts. Use [document-design.md](document-design.md) for PDF layout and navigation. Read [quality-gates.md](quality-gates.md) before verification.
 
@@ -111,7 +111,7 @@ For each chapter include, where supported:
 
 For every substantive core concept, explain rather than merely name it: definition or preserved original wording; intuition and purpose; mechanism, derivation, or steps; assumptions and boundary conditions; a representative example or exam application; failure/attack mode where relevant; distinctions from nearby concepts; and tight citations. Formula entries must define variables and conditions and include an application. Algorithms and protocols must preserve their sequence or message flow. Charts and tables must explain axes/headers, encodings, trend or relationship, and the supported conclusion.
 
-Every explicit Revision topic needs a complete explanation. A ledger row is not “covered” merely because its title or keywords appear. Use the selected depth consistently and record it in the ledger.
+Every explicit Revision topic needs a complete explanation. A ledger row is not “covered” merely because its title or keywords appear. Use the resolved depth for each page and record it in the ledger.
 
 Compress duplicates but retain citations to every occurrence. Never drop later lectures because of context limits; segment the work and merge only after every ledger range has been processed.
 

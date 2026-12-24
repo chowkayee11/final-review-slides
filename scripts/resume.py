@@ -7,7 +7,7 @@ import os
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 
-RULES = 'm3-1'
+RULES = 'm35-1'
 
 
 def digest(root, name):

@@ -11,6 +11,7 @@ All applicable blocking gates must pass. Mark out-of-scope artifact checks N/A w
 | Page coverage | Every page/slide has exactly one valid disposition; none remain uncovered or uncertain. |
 | Sequence | Main review follows lecture and intra-lecture source order. |
 | Review alignment | Every explicit Revision/Review point maps to a final-review location. |
+| Answer usability | For essays check the evidence-to-judgment link. For engineering check conditions, units, validity and missing inputs. Check preview consistency and report resolved depth. |
 | Explanation depth | Every A/B or explicit Revision concept has definition, explanation/mechanism, conditions, example/application, distinctions or failure modes where applicable, and citations; headings alone do not pass. |
 | Assessment fidelity | Exam priorities use Explicit/Observed/Inferred labels with sources. |
 | Visual evidence | Every page requiring visual inspection is marked checked with findings. |
