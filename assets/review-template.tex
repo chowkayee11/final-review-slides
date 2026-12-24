@@ -4,9 +4,16 @@
 \usepackage{fontspec}
 \usepackage{xeCJK}
 \usepackage{amsmath,amssymb,booktabs,longtable,array,graphicx,xcolor,hyperref}
-\setmainfont{TeX Gyre Termes}
-\setsansfont{TeX Gyre Heros}
-\setCJKmainfont{Noto Serif CJK SC}
+\IfFontExistsTF{TeX Gyre Termes}{\setmainfont{TeX Gyre Termes}\typeout{Review font: TeX Gyre Termes}}{%
+  \IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}\typeout{Review font: Times New Roman}}{%
+  \setmainfont{Latin Modern Roman}\typeout{Review font: Latin Modern Roman}}}
+\IfFontExistsTF{TeX Gyre Heros}{\setsansfont{TeX Gyre Heros}\typeout{Review font: TeX Gyre Heros}}{%
+  \IfFontExistsTF{Arial}{\setsansfont{Arial}\typeout{Review font: Arial}}{%
+  \setsansfont{Latin Modern Sans}\typeout{Review font: Latin Modern Sans}}}
+\IfFontExistsTF{Noto Serif CJK SC}{\setCJKmainfont{Noto Serif CJK SC}\typeout{Review font: Noto Serif CJK SC}}{%
+  \IfFontExistsTF{Songti SC}{\setCJKmainfont{Songti SC}\typeout{Review font: Songti SC}}{%
+  \IfFontExistsTF{SimSun}{\setCJKmainfont{SimSun}\typeout{Review font: SimSun}}{%
+  \setCJKmainfont{FandolSong-Regular.otf}\typeout{Review font: FandolSong-Regular.otf}}}}
 \hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.45em}

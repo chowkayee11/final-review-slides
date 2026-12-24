@@ -16,3 +16,5 @@ If all PDF paths fail, stop before full drafting and ask whether source-only del
 After generation, render every PDF to page images and inspect it. Successful compilation alone does not pass visual QA.
 
 On DeepSeek Harness, use only capabilities exposed by the active preset. If no image-inspection tool or multimodal model is available, require explicit manual-review or source-only acceptance and report `PARTIAL`; never infer visual correctness from extracted text.
+
+Use the bundled XeLaTeX font probes before editing the template. Record each "Review font" log line, verify actual glyph coverage, rerun until references settle and inspect rendered pages after substitution. A missing last candidate or missing glyphs requires the next verified backend. Never silently drop CJK or mathematics.

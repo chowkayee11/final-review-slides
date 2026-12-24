@@ -3,8 +3,13 @@
 \usepackage{fontspec}
 \usepackage{xeCJK}
 \usepackage{amsmath,booktabs,hyperref}
-\setmainfont{TeX Gyre Termes}
-\setCJKmainfont{Noto Serif CJK SC}
+\IfFontExistsTF{TeX Gyre Termes}{\setmainfont{TeX Gyre Termes}\typeout{Review font: TeX Gyre Termes}}{%
+  \IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}\typeout{Review font: Times New Roman}}{%
+  \setmainfont{Latin Modern Roman}\typeout{Review font: Latin Modern Roman}}}
+\IfFontExistsTF{Noto Serif CJK SC}{\setCJKmainfont{Noto Serif CJK SC}\typeout{Review font: Noto Serif CJK SC}}{%
+  \IfFontExistsTF{Songti SC}{\setCJKmainfont{Songti SC}\typeout{Review font: Songti SC}}{%
+  \IfFontExistsTF{SimSun}{\setCJKmainfont{SimSun}\typeout{Review font: SimSun}}{%
+  \setCJKmainfont{FandolSong-Regular.otf}\typeout{Review font: FandolSong-Regular.otf}}}}
 \begin{document}
 \section*{Build smoke test / 构建预检}
 English, 中文，and inline mathematics $E=mc^2$.

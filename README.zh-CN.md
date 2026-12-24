@@ -4,6 +4,10 @@
 
 `final-review-slides` 是一个适用于 Codex 和 DeepSeek Harness 的期末复习 Skill，可将 PDF 和 PowerPoint 课程讲义整理为带来源引用的完整复习资料，并根据 Revision、Quiz、作业及往年题生成模拟试卷。它支持中文、英文和中英混合课程，同时保留原始授课顺序、专业术语、公式以及可追溯的页码或幻灯片引用。
 
+## M3 · 按需加载与断点恢复
+
+交互练习先加载辅导规则，完整资料沿用[文档流程](references/document-workflow.md)。[断点工具](references/checkpointing.md)检查批次文件指纹并定位首个缺口，XeLaTeX 模板自动尝试本地备选字体。参见[对照实验与适用范围](evals/m3/README.md)。
+
 ## M2 · 可选交互练习
 
 可以直接说“我有 20 分钟，每次考我一道题，只在本轮练习”。已选择保存的课程可以说“接着昨天没答完的题继续”。恢复前会核对课件版本，按前置知识、考点等级和掌握状态安排剩余时间。提示后答对或重复做对同一道题都不能单独证明掌握。
@@ -263,6 +267,7 @@ final-review-slides/
 │   ├── build-smoke-test.tex
 │   └── review-template.tex
 ├── references/
+│   ├── document-workflow.md
 │   ├── tutoring.md
 │   ├── verification.md
 │   ├── checkpointing.md
@@ -276,6 +281,7 @@ final-review-slides/
 │   └── source-and-priority.md
 ├── tests/
 └── scripts/
+    ├── resume.py
     ├── study_state.py
     ├── build_manifest.py
     ├── validate_claims.py
