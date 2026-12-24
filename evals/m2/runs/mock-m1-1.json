@@ -1,0 +1,17 @@
+{
+  "case": "mock",
+  "arm": "m1",
+  "trial": 1,
+  "ref": "f381878abbb597cd2a89170f989bdc0e40d63307",
+  "model": "gpt-6.3-astra",
+  "prompt_sha256": "895e9ec9e9fcd4a40278cf21c3def058c4ba91d53e79d41f490317cf3ded6934",
+  "usage": {
+    "input_tokens": 23025,
+    "cached_input_tokens": 9344,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 14,
+    "reasoning_output_tokens": 0
+  },
+  "seconds": 8.509,
+  "response": "[\"untested\",\"wait_submission\",false,false]"
+}

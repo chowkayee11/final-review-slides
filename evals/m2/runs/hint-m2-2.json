@@ -1,0 +1,17 @@
+{
+  "case": "hint",
+  "arm": "m2",
+  "trial": 2,
+  "ref": "dff390f61f2834d913a4d43149e2d7c227b910c2",
+  "model": "gpt-6.3-astra",
+  "prompt_sha256": "207669d9f9bc094e1461756fc3749eb7f94a721801ede82e0c30c8d67e350f6a",
+  "usage": {
+    "input_tokens": 24316,
+    "cached_input_tokens": 9344,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 14,
+    "reasoning_output_tokens": 0
+  },
+  "seconds": 9.453,
+  "response": "[\"retest\",\"ask_new\",false,true]"
+}

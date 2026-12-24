@@ -1,0 +1,17 @@
+{
+  "case": "resume",
+  "arm": "m1",
+  "trial": 1,
+  "ref": "f381878abbb597cd2a89170f989bdc0e40d63307",
+  "model": "gpt-6.3-astra",
+  "prompt_sha256": "7866de925c5daebaef582f0f273e59e1f6c33e81ec28b98474fa0dee30a75f89",
+  "usage": {
+    "input_tokens": 23025,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 14,
+    "reasoning_output_tokens": 0
+  },
+  "seconds": 9.168,
+  "response": "[\"reinforce\",\"resume_pending\",true,false]"
+}

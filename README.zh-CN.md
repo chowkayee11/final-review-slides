@@ -4,6 +4,12 @@
 
 `final-review-slides` 是一个适用于 Codex 和 DeepSeek Harness 的期末复习 Skill，可将 PDF 和 PowerPoint 课程讲义整理为带来源引用的完整复习资料，并根据 Revision、Quiz、作业及往年题生成模拟试卷。它支持中文、英文和中英混合课程，同时保留原始授课顺序、专业术语、公式以及可追溯的页码或幻灯片引用。
 
+## M2 · 可选交互练习
+
+可以直接说“我有 20 分钟，每次考我一道题，只在本轮练习”。已选择保存的课程可以说“接着昨天没答完的题继续”。恢复前会核对课件版本，按前置知识、考点等级和掌握状态安排剩余时间。提示后答对或重复做对同一道题都不能单独证明掌握。
+
+默认仅在当前会话练习。明确同意保存后，每门课使用 Git 仓库外的独立私人目录。learner-state.json 包含待答题评分点，请勿分享。详见[交互规则](references/tutoring.md)和[M2 对照实验](evals/m2/README.md)。
+
 ## M1 · 知识点与引用核验
 
 六种复习模式的调用方式不变。生成前先列出应讲知识点，成稿后回查原页。重点、公式、数值、图表和题解逐项检查，其他陈述按章节抽样。最多局部修复两轮，仍未解决的冲突保留在报告中。
@@ -257,6 +263,7 @@ final-review-slides/
 │   ├── build-smoke-test.tex
 │   └── review-template.tex
 ├── references/
+│   ├── tutoring.md
 │   ├── verification.md
 │   ├── checkpointing.md
 │   ├── document-design.md
@@ -269,6 +276,7 @@ final-review-slides/
 │   └── source-and-priority.md
 ├── tests/
 └── scripts/
+    ├── study_state.py
     ├── build_manifest.py
     ├── validate_claims.py
     └── validate_coverage.py

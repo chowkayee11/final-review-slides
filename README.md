@@ -4,6 +4,12 @@
 
 `final-review-slides` is an agent skill for Codex and DeepSeek Harness that turns PDF and PowerPoint lecture materials into source-cited final-exam review packs and mock exams. It supports English, Chinese, and mixed-language courses while preserving lecture order, technical terminology, formulas, and traceable page or slide references.
 
+## M2 · Optional tutoring
+
+Try “Quiz me one question at a time. I have 20 minutes. Keep this session only.” For a saved course try “Resume yesterday’s unfinished question.” The tutor checks source versions before using prior attempts. It prioritizes prerequisites and weak concepts within the remaining time. A hint or a repeat of the same question cannot establish mastery.
+
+Practice defaults to session only. With explicit consent, use a private course directory outside Git for learner-state.json, which includes a private marking rubric. Never share this file. See [tutoring](references/tutoring.md) and [M2 evaluation](evals/m2/README.md).
+
 ## M1 · Evidence checks
 
 The six modes still work as before. The Skill now lists expected concepts before drafting and reviews claims against physical source pages. It checks high-risk items in full and samples other claims by chapter. Missing or conflicting evidence stays visible after at most two targeted repairs.
@@ -247,6 +253,7 @@ final-review-slides/
 │   ├── build-smoke-test.tex
 │   └── review-template.tex
 ├── references/
+│   ├── tutoring.md
 │   ├── verification.md
 │   ├── checkpointing.md
 │   ├── document-design.md
@@ -259,6 +266,7 @@ final-review-slides/
 │   └── source-and-priority.md
 ├── tests/
 └── scripts/
+    ├── study_state.py
     ├── build_manifest.py
     ├── validate_claims.py
     └── validate_coverage.py
