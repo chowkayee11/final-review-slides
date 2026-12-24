@@ -92,7 +92,11 @@ def process(root,settings,record=None):
                 tmp.replace(path)
             finally:
                 tmp.unlink(missing_ok=True)
-    return dict(sources=plan,absent=sorted(set(old)-set(sources)),recompute_global=True)
+    workload = dict(files=len(sources), pages=sum(m['pages'] for m in sources.values()),
+                    visual_pages=sum(len(set(m['visual_required'])) for m in sources.values()),
+                    verified_pages=sum(item['reused'] for item in plan.values()),
+                    complete_files=sum(item['next_page'] is None for item in plan.values()))
+    return dict(workload=workload,sources=plan,absent=sorted(set(old)-set(sources)),recompute_global=True)
 
 
 if __name__ == '__main__':

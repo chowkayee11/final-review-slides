@@ -4,6 +4,12 @@
 
 `final-review-slides` is an agent skill for Codex and DeepSeek Harness that turns PDF and PowerPoint lecture materials into source-cited final-exam review packs and mock exams. It supports English, Chinese, and mixed-language courses while preserving lecture order, technical terminology, formulas, and traceable page or slide references.
 
+## First run
+
+Attach a PDF or PPTX and say `$final-review-slides Help me study this course`. Try one lecture first. Multi-lecture reviews show a verified excerpt and continue without waiting. Say “preview only” to pause, or ask for a full essay argument or a step-by-step circuit derivation.
+
+The workflow reports source and visual page counts plus verified progress. These do not predict subscription usage. Ask for a quick reference only if time is short. [Evaluation and limits](evals/m35/README.md)
+
 ## M3 · Context and recovery
 
 Interactive turns load the tutoring guide. Full packs follow the [document workflow](references/document-workflow.md). The [checkpoint helper](references/checkpointing.md) checks saved batch fingerprints and locates the first gap. XeLaTeX templates try local fallback fonts. See the [paired results](evals/m3/README.md) for the scope and timing limits.
@@ -29,7 +35,7 @@ $final-review-slides Prepare a bilingual exam review from these lectures.
 mode: cram
 exam_in: 2 days
 language: bilingual
-depth: comprehensive
+depth: auto
 flashcards: true
 ```
 
@@ -51,7 +57,7 @@ Mode selects artifacts. Depth controls explanation detail. Optional `flashcards:
 - Automatically resolves the output language when the user does not specify one.
 - Uses Chinese explanations by default while retaining important English definitions, technical terms, proper nouns, abbreviations, formula variables, and exam-relevant original wording.
 - Supports `auto`, `zh`, `en`, and `bilingual` language modes.
-- Supports `concise`, `comprehensive`, and `deep` explanation depths; `comprehensive` is the default.
+- Defaults to `auto` with manual `concise`, `comprehensive` and `deep` overrides.
 - Builds a global course map before writing lecture-by-lecture summaries.
 - Preserves the original lecture and slide sequence in the main review.
 - Adds tight citations such as `[Lecture 04, p.17]` and `[Quiz 2, Q3]`.
@@ -181,8 +187,9 @@ The skill does not translate variables, standard abbreviations, theorem names, a
 
 | Level | Intended use |
 |---|---|
+| `auto` | Default. Deep treatment for priority topics, derivations and essays. |
 | `concise` | Faster review with compact explanations; source coverage is still mandatory. |
-| `comprehensive` | Default teaching-oriented review with definitions, intuition, mechanisms, conditions, examples, distinctions, and citations. |
+| `comprehensive` | Teaching-oriented review with definitions, intuition, mechanisms, conditions, examples, distinctions, and citations. |
 | `deep` | More detailed derivations, protocol traces, worked applications, and boundary-case analysis. |
 
 Mentioning a topic title or keyword does not count as explaining it. Explicit Revision topics and high-importance concepts must receive complete explanations.
@@ -257,6 +264,7 @@ final-review-slides/
 │   ├── build-smoke-test.tex
 │   └── review-template.tex
 ├── references/
+│   ├── adaptive-review.md
 │   ├── document-workflow.md
 │   ├── tutoring.md
 │   ├── verification.md

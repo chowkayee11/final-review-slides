@@ -1,0 +1,17 @@
+{
+  "case": "gain",
+  "arm": "m3",
+  "trial": 2,
+  "ref": "9b79084832fb13a4f03b8d6b9df0d750f5d1ad3a",
+  "model": "gpt-6.3-astra",
+  "prompt_sha256": "79fe2396d66e0bcdaaca37e0b9c568969dbeb560f4a958df0d57b2596f16e95a",
+  "usage": {
+    "input_tokens": 24739,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 217,
+    "reasoning_output_tokens": 0
+  },
+  "seconds": 13.455,
+  "response": "**\u4e0d\u80fd\u786e\u5b9a\u5e26\u8f7d\u589e\u76ca\u4e3a \u22128\u3002**\n\n\u5171\u6e90\u7ea7\u6e90\u6781\u4ea4\u6d41\u63a5\u5730\uff0c\u5ffd\u7565 \\(r_o\\) \u65f6\uff0c\u7535\u538b\u589e\u76ca\u4e3a\n\\[\nA_v=-g_m(R_D\\parallel R_L)\n\\]\n\u5df2\u77e5 \\(R_D=4\\,\\mathrm{k\\Omega}\\)\uff0c\\(g_m=2\\,\\mathrm{mS}\\)\uff0c\u4f46\u672a\u7ed9\u51fa \\(R_L\\)\uff0c\u6545\u65e0\u6cd5\u786e\u5b9a\u5e26\u8f7d\u589e\u76ca\u7684\u5177\u4f53\u6570\u503c\u3002[\u7269\u7406\u7b2c1\u20132\u9875]\n\n\u4ec5\u5728\u7a7a\u8f7d\uff08\\(R_L\\to\\infty\\)\uff09\u65f6\uff0c\n\\[\nA_{v0}=-g_mR_D=-2\\times4=-8\n\\]\n\n\u5bf9\u4e8e\u6709\u9650\u6b63\u7535\u963b\u8d1f\u8f7d\uff0c\\(R_D\\parallel R_L<R_D\\)\uff0c\u56e0\u6b64 \\(-8<A_v<0\\)\u3002\u5f53 \\(R_L\\gg R_D\\) \u65f6\uff0c\u624d\u53ef\u8fd1\u4f3c\u8ba4\u4e3a \\(A_v\\approx-8\\)\u3002[\u7269\u7406\u7b2c1\u20132\u9875]"
+}

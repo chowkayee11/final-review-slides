@@ -4,6 +4,12 @@
 
 `final-review-slides` 是一个适用于 Codex 和 DeepSeek Harness 的期末复习 Skill，可将 PDF 和 PowerPoint 课程讲义整理为带来源引用的完整复习资料，并根据 Revision、Quiz、作业及往年题生成模拟试卷。它支持中文、英文和中英混合课程，同时保留原始授课顺序、专业术语、公式以及可追溯的页码或幻灯片引用。
 
+## 第一次使用
+
+上传一份 PDF 或 PPTX，输入 `$final-review-slides 帮我复习这门课`。先试一讲即可。多讲完整复习会先给出经核对的首章片段，随后继续，无需确认。想先看效果就说“只做第一讲样例，看完再继续”。想调整就说“把这道论述题写成能上考场的完整答案”或“请补出工作区判断、公式代入和单位”。
+
+文科题强调材料、论证和结论。电路题先查连接和假设，参数不足时给出符号表达式。完整课件按文件、页数、视觉检查和可复用进度说明工作量。页数不能直接换算套餐额度。赶时间可以说“只做重点速查”。[评测与限制](evals/m35/README.md)
+
 ## M3 · 按需加载与断点恢复
 
 交互练习先加载辅导规则，完整资料沿用[文档流程](references/document-workflow.md)。[断点工具](references/checkpointing.md)检查批次文件指纹并定位首个缺口，XeLaTeX 模板自动尝试本地备选字体。参见[对照实验与适用范围](evals/m3/README.md)。
@@ -29,7 +35,7 @@ $final-review-slides 请按课件顺序整理期末复习资料。
 mode: cram
 exam_in: 2 days
 language: bilingual
-depth: comprehensive
+depth: auto
 flashcards: true
 ```
 
@@ -51,7 +57,7 @@ flashcards: true
 - 用户没有指定语言时自动选择输出语言，不会中断任务询问。
 - 默认用中文解释，同时保留重要英文定义、专业术语、专有名词、缩写、公式变量及考试可能使用的英文原文。
 - 支持 `auto`、`zh`、`en`、`bilingual` 四种语言模式。
-- 支持 `concise`、`comprehensive`、`deep` 三种讲解深度，默认为 `comprehensive`。
+- 支持 `concise`、`comprehensive`、`deep` 三种手动深度，默认按考点自动选择（`auto`）。
 - 逐章总结前先建立全局课程结构图。
 - `final-review` 严格按照讲义和幻灯片的原始顺序编写。
 - 为知识点添加 `[Lecture 04, p.17]`、`[Quiz 2, Q3]` 等紧密来源引用。
@@ -180,8 +186,9 @@ DeepSeek Harness 也会扫描 `.agents/skills` 和 `~/.agents/skills`。`SKILL.m
 
 | 等级 | 适用场景 |
 |---|---|
+| `auto` | 默认按考点选择深度，重点、推导及论述题深入展开。 |
 | `concise` | 用于快速复习，讲解较紧凑，但仍必须覆盖全部来源。 |
-| `comprehensive` | 默认模式；包含定义、直觉、机制、条件、例子、辨析和来源引用。 |
+| `comprehensive` | 包含定义、直觉、机制、条件、例子、辨析和来源引用。 |
 | `deep` | 提供更详细的推导、协议流程、应用计算和边界情况分析。 |
 
 只写出标题、关键词或一句摘要不算完成讲解。Revision 明确点名的主题和高重要度知识点必须获得完整解释。
@@ -267,6 +274,7 @@ final-review-slides/
 │   ├── build-smoke-test.tex
 │   └── review-template.tex
 ├── references/
+│   ├── adaptive-review.md
 │   ├── document-workflow.md
 │   ├── tutoring.md
 │   ├── verification.md

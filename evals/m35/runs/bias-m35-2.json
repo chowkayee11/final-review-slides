@@ -1,0 +1,17 @@
+{
+  "case": "bias",
+  "arm": "m35",
+  "trial": 2,
+  "ref": "962e517476f7d37c63e391dfec435049219bc89d",
+  "model": "gpt-6.3-astra",
+  "prompt_sha256": "c76715d2afa5568ce23f5b03f2ef5f42e8de3b8b2a0ae49381f34bf8afa6de07",
+  "usage": {
+    "input_tokens": 25700,
+    "cached_input_tokens": 9344,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 300,
+    "reasoning_output_tokens": 0
+  },
+  "seconds": 19.261,
+  "response": "\u89e3\uff1a\u6e90\u6781\u63a5\u5730\uff0c\u6545 \\(V_S=0\\)\uff0c\u6805\u6e90\u7535\u538b\u4e3a\n\\[\nV_{GS}=V_G-V_S=2\\,\\mathrm V>V_T=1\\,\\mathrm V\n\\]\n\u56e0\u6b64 NMOS \u5bfc\u901a\uff0c\u8fc7\u9a71\u52a8\u7535\u538b\u4e3a \\(1\\,\\mathrm V\\)\u3002\u3010\u7269\u7406\u7b2c1\u9875\u3011\n\n\u5047\u8bbe NMOS \u5de5\u4f5c\u5728\u9971\u548c\u533a\uff0c\u5ffd\u7565\u6c9f\u9053\u957f\u5ea6\u8c03\u5236\uff0c\u5219\n\\[\nI_D=1\\,\\mathrm{mA/V^2}\\times(2-1)^2\\,\\mathrm{V^2}\n=1\\,\\mathrm{mA}\n\\]\n\u3010\u7269\u7406\u7b2c2\u9875\u3011\n\n\u7531\u6f0f\u6781\u56de\u8def\u7535\u538b\u5173\u7cfb\u5f97\n\\[\nV_{DS}=5\\,\\mathrm V-1\\,\\mathrm{mA}\\times2\\,\\mathrm{k\\Omega}\n=3\\,\\mathrm V\n\\]\n\u3010\u7269\u7406\u7b2c1\u9875\u3011\n\n\u68c0\u9a8c\uff1a\\(V_{DS}=3\\,\\mathrm V\\geq V_{GS}-V_T=1\\,\\mathrm V\\)\uff0c\u6ee1\u8db3\u9971\u548c\u6761\u4ef6\uff0c\u5047\u8bbe\u6210\u7acb\u3002\u3010\u7269\u7406\u7b2c2\u9875\u3011\n\n**\u6545\u9759\u6001\u5de5\u4f5c\u70b9\u4e3a**\n\\[\n\\boxed{I_{DQ}=1\\,\\mathrm{mA},\\quad V_{DSQ}=3\\,\\mathrm V}\n\\]\nNMOS \u5de5\u4f5c\u5728\u9971\u548c\u533a\u3002"
+}

@@ -1,0 +1,17 @@
+{
+  "case": "gain",
+  "arm": "m3",
+  "trial": 1,
+  "ref": "9b79084832fb13a4f03b8d6b9df0d750f5d1ad3a",
+  "model": "gpt-6.3-astra",
+  "prompt_sha256": "79fe2396d66e0bcdaaca37e0b9c568969dbeb560f4a958df0d57b2596f16e95a",
+  "usage": {
+    "input_tokens": 24739,
+    "cached_input_tokens": 9344,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 240,
+    "reasoning_output_tokens": 0
+  },
+  "seconds": 13.629,
+  "response": "**\u4e0d\u80fd\u786e\u5b9a\u3002** \u5171\u6e90\u7ea7\u6e90\u6781\u4ea4\u6d41\u63a5\u5730\uff0c\u5df2\u77e5 \\(R_D=4\\,\\mathrm{k\\Omega}\\)\uff0c\u4f46\u5916\u63a5\u8d1f\u8f7d \\(R_L\\) \u672a\u7ed9\u5b9a\u3002[\u7269\u7406\u7b2c1\u9875]\n\n\u5ffd\u7565 \\(r_o\\)\uff0c\u7531\u7535\u538b\u589e\u76ca\u516c\u5f0f\u5f97\uff1a\n\n\\[\nA_v=-g_m(R_D\\parallel R_L)\n=-8\\frac{R_L}{4\\,\\mathrm{k\\Omega}+R_L}\n\\]\n\n\u5176\u4e2d \\(g_m=2\\,\\mathrm{mS}\\)\u3002[\u7269\u7406\u7b2c2\u9875]\n\n\u4ec5\u5f53\u7a7a\u8f7d\uff08\\(R_L\\to\\infty\\)\uff09\u65f6\uff0c\\(A_v=-8\\)\uff1b\u5f53 \\(R_L\\gg R_D\\) \u65f6\uff0c\\(A_v\\approx-8\\)\u3002\u5bf9\u4e8e\u6709\u9650\u6b63\u7535\u963b\u8d1f\u8f7d\uff0c\\(R_D\\parallel R_L<R_D\\)\uff0c\u6545 \\(-8<A_v<0\\)\u3002\n\n\u56e0\u6b64\uff0c**\u22128 \u662f\u7a7a\u8f7d\u589e\u76ca\uff0c\u7f3a\u5c11 \\(R_L\\) \u7684\u5177\u4f53\u6570\u503c\uff0c\u65e0\u6cd5\u786e\u5b9a\u5e26\u8f7d\u589e\u76ca\u3002** [\u7269\u7406\u7b2c1\u20132\u9875]"
+}

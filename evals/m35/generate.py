@@ -50,7 +50,9 @@ def generate(job):
 if __name__ == '__main__':
     refs = {'m3':BASE,'m35':git('rev-parse',sys.argv[1]).strip()}
     rules = {a:instructions(ref) for a,ref in refs.items()}
-    cases = json.loads(git('show',refs['m35']+':evals/m2/cases.json'))
+    cases = json.loads(git('show',refs['m35']+':evals/m35/cases.json'))
+    if {c['id'] for c in cases} != {'history','policy','bias','gain'} or len(cases)!=4:
+        raise ValueError('Unexpected M3.5 sample set')
     jobs = [(c,a,t) for c in cases for a in refs for t in range(1,4)]
     random.Random(20261222).shuffle(jobs)
     OUT.mkdir(exist_ok=True)

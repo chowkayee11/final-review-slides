@@ -75,3 +75,18 @@ class Resume(unittest.TestCase):
         self.record(2)
         (self.root/'2.md').unlink()
         self.assertEqual(self.plan()['next_page'],2)
+
+    def test_workload_after_invalidation(self):
+        def counts():
+            return process(self.root,self.settings)['workload']
+        self.assertEqual(counts(),dict(files=1,pages=2,visual_pages=1,
+                                      verified_pages=1,complete_files=0))
+        self.record(2)
+        self.assertEqual(counts()['complete_files'],1)
+        self.settings[1]='auto'
+        self.assertEqual(counts()['verified_pages'],0)
+        self.record(1)
+        self.assertEqual(counts()['verified_pages'],1)
+        self.meta['sha256']='changed'
+        self.save()
+        self.assertEqual(counts()['verified_pages'],0)
